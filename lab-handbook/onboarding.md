@@ -8,6 +8,7 @@
 - [ ] Get added to the group's shared drive folder
 - [ ] Optional: find another student to swap drafts with for peer review
 - [ ] Set up GitHub (below), and read [github-basics.md](github-basics.md) if you are new to Git
+- [ ] Create an Overleaf account with your university email and link it to GitHub (Overleaf Account Settings); each project's paper repo is set up as described in the Overleaf section of [github-basics.md](github-basics.md#overleaf)
 
 ## GitHub setup
 
