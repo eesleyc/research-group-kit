@@ -4,6 +4,7 @@
 **Target venue:** [journal]
 **Status:** [design / data collection / analysis / drafting / under review / R&R]
 **Project log:** [link to the shared Google Doc, or see PROJECT_LOG.md]
+**Paper:** [link to the Overleaf project] · [link to the -paper repo]
 
 ## Research question
 
@@ -38,7 +39,7 @@ Every number in the paper must come from a script in this repo. No numbers typed
 
 - [ ] Repo is **Private** and owned by the organization, not a personal account
 - [ ] [group] team added under Settings > Collaborators and teams
-- [ ] Overleaf project linked to `paper/`
+- [ ] Paper repo created from Overleaf (Menu > Sync > GitHub), Private, in the organization, with the [group] team added, and linked above and in `paper/README.md`
 - [ ] `data/raw/README.md` filled in with the raw data location and risk classification
 - [ ] Project log started (PROJECT_LOG.md or a shared Google Doc linked above)
 

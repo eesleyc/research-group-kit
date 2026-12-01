@@ -10,12 +10,12 @@ We will pilot this with one project for a term and adjust it together.
 
 ## Project setup
 
-Every project gets one private repo in the group's GitHub organization with the same folder layout (see the project-template repo), so anyone in the group, or a new RA, can find things without asking. The manuscript lives in Overleaf, synced to the repo's `paper/` folder.
+Every project gets one private repo in the group's GitHub organization with the same folder layout (see the project-template repo), so anyone in the group, or a new RA, can find things without asking. The manuscript lives in Overleaf, synced to a separate private paper repo (`[group]-[short-project-name]-paper`), since Overleaf can only sync a whole repo; tables and figures are copied into it unchanged from the project repo's `output/` folder (see [github-basics.md](github-basics.md)).
 
 | File type | Location | Who has access |
 | --- | --- | --- |
 | Code, de-identified data, outputs | Private repo in the group's GitHub organization | Student, advisor, named coauthors |
-| Manuscript | Overleaf, synced to the repo | Coauthors |
+| Manuscript | Overleaf, synced to the project's paper repo | Coauthors |
 | Raw data with personal identifiers | University storage approved for high-risk data, per the IRB protocol | Only people listed on the protocol |
 | Project log, memos, comments | Shared drive folder | Project team |
 | Literature | Group reference library | Whole group |
