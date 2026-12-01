@@ -25,6 +25,12 @@ The core norms, in brief:
 3. Students disclose in one line how AI was used on a draft, send a half-page thinking memo in their own words with any polished draft, and say where they pushed back on comments and why.
 4. Before a full draft reaches the advisor, students run an AI referee review and a reproducibility check, and are encouraged (though not required) to swap drafts with another student.
 
+## How this relates to other resources
+
+This kit builds on a lot of good existing work, and I would very much encourage people to read these directly. Public lab manuals have a long tradition, with Mariam Aly's ([Nature column](https://www.nature.com/articles/d41586-018-06167-w), [manual](https://github.com/alylab/labmanual)) as the best-known example, and several labs have now published AI policies, including [Todd Gureckis's](https://todd.gureckislab.org/2026/03/06/genaipolicy) and the [Schuck Lab's](https://schucklab.gitlab.io/ai-policy.html). Arjun Krishnan's [expertise before augmentation guide](https://doi.org/10.5281/zenodo.18452319) is in my view the clearest framework for deciding which tasks trainees should hand to AI, and [Bastani et al. (2025)](https://doi.org/10.1073/pnas.2422633122) give field-experimental evidence that guardrails matter for learning. On the project side, the template draws on Gentzkow and Shapiro's [Code and Data for the Social Sciences](https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf), the World Bank's [DIME Analytics Data Handbook](https://worldbank.github.io/dime-data-handbook/), and the Social Science Data Editors' [template README](https://social-science-data-editors.github.io/template_README/). For AI use cases in economic and management research, Anton Korinek's [JEL article and its regular updates](https://www.genaiforecon.org) are the standard reference.
+
+What I have tried to add is a focus on the advising relationship itself, with norms that apply to the advisor as well as the student and that are designed to keep students' own reasoning visible, and a working template repo and handbook that a group can adopt in an afternoon.
+
 ## How to use it
 
 1. **Get a copy.** Click **Use this template** at the top of this page to create your own copy, or download the repo as a zip.

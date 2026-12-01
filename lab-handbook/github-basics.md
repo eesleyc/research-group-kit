@@ -4,7 +4,7 @@ You do not need to be a Git expert. This covers what you need day to day.
 
 ## Naming
 
-Repos are named `[group]-[short-project-name]`, lowercase with hyphens, for example `smithlab-platform-entry`. The paper repo synced with Overleaf adds `-paper`, for example `smithlab-platform-entry-paper` (see Overleaf below). The prefix keeps the group's repos easy to find in a shared university organization.
+Repos are named `[group]-[short-project-name]`, lowercase with hyphens, for example `smithlab-platform-entry`. The prefix keeps the group's repos easy to find in a shared university organization.
 
 ## Two ways to work
 
@@ -26,24 +26,14 @@ Run `git pull` before you start work each day so you have your coauthors' latest
 ## Habits that help
 
 - **Commit small and often** with messages that say what changed and why ("Add district fixed effects to main spec", not "update").
+- **Run `run_all.sh` before pushing results** that will go into a draft, so the outputs in the repo always match the code.
 - **Push before each weekly meeting** so your advisor sees your current code and outputs.
 - **Use a branch for big changes** you are unsure about (`git checkout -b try-new-spec`), then open a pull request so a coauthor can look before it is merged.
 - **Never commit raw or identifiable data, passwords or API keys.** The template's `.gitignore` blocks the common cases, but check `git status` before committing. If something sensitive is committed by mistake, tell your advisor right away; deleting it in a later commit does not remove it from the history.
 
 ## Overleaf
 
-Overleaf can only sync with a whole GitHub repo, not a folder inside one, so each project's paper lives in its own small repo, `[group]-[short-project-name]-paper`, next to the project repo.
-
-**Set up once per project:**
-
-1. Create the project in Overleaf.
-2. In Overleaf, go to Menu > Sync > GitHub and create a new GitHub repository from the project. Set the owner to the [ORGANIZATION] organization, make it **Private**, and name it with `-paper` on the end. This needs an Overleaf plan with GitHub sync; ask your advisor if yours does not. If the organization is not offered as an owner, an organization owner may need to approve Overleaf's access to it.
-3. Add the [group] team to the paper repo, the same way as for the project repo.
-4. Put the paper repo's link in the project repo's README and `paper/README.md`.
-
-**Getting tables and figures into the paper:** after you rerun the analysis, copy the `output/tables/` and `output/figures/` folders from the project repo into the paper repo unchanged (in Finder or File Explorer, or from the project repo folder with `cp -R output/tables output/figures ../REPO-paper/`). Commit and push the paper repo, then pull the changes into Overleaf from Menu > Sync > GitHub. In the .tex, use `\input{tables/t1.tex}` and `\includegraphics{figures/fig1.pdf}`. Never edit the copied files or type numbers into the .tex by hand; if a number is wrong, fix the code, rerun it and copy again.
-
-If your Overleaf plan has no GitHub sync, upload the same folders to the Overleaf project directly (Upload) instead.
+In the Overleaf project, use Menu > Sync > GitHub to link it to the repo's `paper/` folder (this needs an Overleaf plan with GitHub sync; ask your advisor if yours does not). Pull and push from Overleaf the same way you would from your computer.
 
 ## AI coding tools
 
