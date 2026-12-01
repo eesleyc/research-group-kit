@@ -1,6 +1,6 @@
 # [Project] log
 
-Owned by the student. Update by 6 pm the evening before each meeting. If the team keeps the log as a shared Google Doc, put the link in README.md and delete this file.
+Owned by the student. Update by [6 pm] the evening before each meeting. If the team keeps the log as a shared Google Doc, put the link in README.md and delete this file.
 
 ## Current status (3 to 5 lines, updated weekly)
 

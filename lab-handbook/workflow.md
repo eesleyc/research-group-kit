@@ -4,8 +4,8 @@ The full version is in [workflow-and-ai-norms.md](workflow-and-ai-norms.md).
 
 ## Weekly rhythm
 
-1. By 6 pm the evening before your meeting, update the project log (status in 3 to 5 lines, your one most important open question, next steps) and push new code and outputs.
-2. The advisor pre-reads when he can. The meeting is designed to work without it.
+1. By [6 pm] the evening before your meeting, update the project log (status in 3 to 5 lines, your one most important open question, next steps) and push new code and outputs.
+2. The advisor pre-reads when they can. The meeting is designed to work without it.
 3. First five minutes of the meeting: read the log update together.
 4. Rest of the meeting: open questions, starting with the one you are least sure about.
 5. Within 24 hours after: correct any AI-drafted notes and add decisions to the decision log.
