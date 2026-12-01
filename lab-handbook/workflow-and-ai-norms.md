@@ -20,7 +20,7 @@ Every project gets one private repo in the group's GitHub organization with the 
 | Project log, memos, comments | Shared drive folder | Project team |
 | Literature | Group reference library | Whole group |
 
-Two rules on data. Raw data with identifiers never goes into GitHub, a personal laptop folder that syncs to a consumer cloud, or an AI tool. Every number in a draft must be produced by code in the repo, with no numbers typed in by hand.
+Two rules on data. Raw data with identifiers never goes into GitHub or a personal laptop folder that syncs to a consumer cloud, and stays out of AI tools unless the tool is approved for that data (AI norm 5 below). Every number in a draft must be produced by code in the repo, with no numbers typed in by hand.
 
 ## Project log
 
