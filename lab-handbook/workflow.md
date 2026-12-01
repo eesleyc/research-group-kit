@@ -18,8 +18,8 @@ Rule of thumb: use AI for a task when you could do it yourself and check the res
 2. Send a half-page thinking memo in your own words with any polished draft.
 3. When responding to comments, say where you pushed back and why.
 4. You own everything you submit: check every AI-generated citation (against the reference manager), number and quote, never list AI as an author, and report errors in AI-assisted work right away.
-5. No identifiable data, partner-confidential data or confidential referee reports in AI tools unless the tool is approved for that data and the partner agreement allows it.
-6. Ask AI for critique, questions and hints before finished answers, and write the fix yourself.
+5. Ask AI for critique, questions and hints before finished answers, and write the fix yourself.
+6. No identifiable data, partner-confidential data or confidential referee reports in AI tools unless the tool is approved for that data and the partner agreement allows it.
 
 ## Before a draft reaches your advisor
 

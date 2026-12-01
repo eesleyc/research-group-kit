@@ -4,6 +4,7 @@
 **Target venue:** [journal]
 **Status:** [design / data collection / analysis / drafting / under review / R&R]
 **Project log:** [link to the shared doc, or see PROJECT_LOG.md]
+**Paper:** [link to the Overleaf project] · [link to the -paper repo]
 
 This README is written so that it can grow into a journal replication package. Its sections follow the [template README for social science replication packages](https://social-science-data-editors.github.io/template_README/) endorsed by the AEA and other journals' data editors.
 
@@ -22,6 +23,8 @@ For each data source:
 | Source | Provider and citation | How access was obtained | Can it be shared? | Risk level | Location |
 | --- | --- | --- | --- | --- | --- |
 | | | | | Low / Moderate / High | (location only for restricted data; see `data/raw/README.md`) |
+
+Only data at risk levels your university approves for GitHub may be in this repo (often Low and Moderate only).
 
 - **Sources:** what, from whom, dates collected, and how access was obtained
 - **Raw data location:** where the raw data is stored (location only; see `data/raw/README.md`)
@@ -65,7 +68,7 @@ Keep a running record here (it makes the paper's disclosure statement easy to wr
 
 - [ ] Repo is **Private** and owned by the organization, not a personal account
 - [ ] [group] team added under Settings > Collaborators and teams
-- [ ] Overleaf project linked to `paper/`
+- [ ] Paper repo created from Overleaf (Menu > Sync > GitHub), Private, in the organization, with the [group] team added, and linked above and in `paper/README.md`
 - [ ] `data/raw/README.md` filled in with the raw data location and risk classification
 - [ ] Project log started (PROJECT_LOG.md or a shared doc linked above)
 

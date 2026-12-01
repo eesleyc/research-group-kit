@@ -4,7 +4,7 @@ You do not need to be a Git expert. This covers what you need day to day.
 
 ## Naming
 
-Repos are named `[group]-[short-project-name]`, lowercase with hyphens, for example `smithlab-platform-entry`. The prefix keeps the group's repos easy to find in a shared university organization.
+Repos are named `[group]-[short-project-name]`, lowercase with hyphens, for example `smithlab-platform-entry`. The paper repo synced with Overleaf adds `-paper`, for example `smithlab-platform-entry-paper` (see Overleaf below). The prefix keeps the group's repos easy to find in a shared university organization.
 
 ## Two ways to work
 
@@ -43,7 +43,7 @@ Overleaf can only sync with a whole GitHub repo, not a folder inside one, so eac
 4. Add the [group] team to the paper repo, the same way as for the project repo.
 5. Put the paper repo's link in the project repo's README and `paper/README.md`.
 
-**Getting tables and figures into the paper:** after you rerun the analysis, copy the `output/tables/` and `output/figures/` folders from the project repo into the paper repo unchanged (in Finder or File Explorer, or from the project repo folder with `cp -R output/tables output/figures ../REPO-paper/`). Commit and push the paper repo, then pull the changes into Overleaf from Menu > Sync > GitHub. In the .tex, use `\input{tables/t1.tex}` and `\includegraphics{figures/fig1.pdf}`. Never edit the copied files or type numbers into the .tex by hand; if a number is wrong, fix the code, rerun it and copy again.
+**Getting tables and figures into the paper:** after you rerun the analysis with `run_all.sh`, copy the `output/tables/` and `output/figures/` folders from the project repo into the paper repo unchanged (in Finder or File Explorer, or from the project repo folder with `cp -R output/tables output/figures ../REPO-paper/`). Commit and push the paper repo, then pull the changes into Overleaf from Menu > Sync > GitHub. In the .tex, use `\input{tables/t1.tex}` and `\includegraphics{figures/fig1.pdf}`. Never edit the copied files or type numbers into the .tex by hand; if a number is wrong, fix the code, rerun it and copy again.
 
 Sync does not happen automatically: pull in Overleaf after you push, and push from Overleaf before others pull. Keep the paper repo under about 100 MB, and commits under about 100 files.
 

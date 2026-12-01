@@ -10,17 +10,19 @@ labels: ["draft review"]
 
 ## AI referee review
 
-- [ ] Ran the AI referee review using `notes/ai_referee_prompt.md`, with no raw data, partner-confidential material or confidential referee reports
+- [ ] Wrote my own list of the paper's three biggest weaknesses first
+- [ ] Ran the AI referee review (critique only, no rewritten text) using `notes/ai_referee_prompt.md`, with no raw data, partner-confidential material or confidential referee reports
 - [ ] Decided myself which points are valid
 - [ ] Summary of what the review caught and what I changed (a few lines, below or linked):
 
 ## Reproducibility check
 
-- [ ] Reran the full pipeline from raw data on a clean setup (`01_clean`, then `02_analysis`, then `03_figures`)
-- [ ] Reviewed the code for bugs (AI review is fine; I checked every change before committing)
+- [ ] Ran `run_all.sh` from raw data on a clean setup
+- [ ] Reviewed the code for bugs (AI review is fine; I checked every change before committing), and any AI-written analysis code passed a check on simulated data
 - [ ] Every number, table and figure in the draft matches the current files in `output/`
-- [ ] "Map from paper to code" in the README is up to date
-- [ ] Tables and figures copied unchanged from `output/` into the paper
+- [ ] Every citation checked against the reference manager
+- [ ] "Map from paper to code" and "AI use in this project" in the README are up to date
+- [ ] Tables and figures copied unchanged from `output/` into the paper repo
 - [ ] Code and outputs pushed
 
 ## Thinking memo and disclosure
