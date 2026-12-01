@@ -1,0 +1,46 @@
+# Research Group Kit: Advising PhD Students When Everyone Uses AI
+
+A free, adaptable set of templates for running a research group in which faculty and doctoral students both use AI every day. It includes a project template repo, an internal lab handbook, and a set of norms for AI use, all designed to keep students' own research judgment visible and growing while letting AI take on the checking, debugging and note-taking that used to eat up everyone's time.
+
+Created by Chuck Eesley (Professor, Management Science and Engineering, Stanford University). Free to use and adapt under CC BY 4.0.
+
+## Why I made this
+
+For most of my career my work with doctoral students has moved through email and weekly meetings, and that worked reasonably well until both my students and I started using AI to help draft emails, comments and responses to comments. At that point I noticed that it was getting harder for me to see what a student actually thought, where they were stuck, and which choices in a polished draft were theirs, and I suspect many advisors have had the same experience. For instance, a response to my comments would come back well written and agreeable on every point, and I could not tell whether the student had been persuaded or had simply asked an AI to address each comment, so I ended up spending my time on polish when I would much rather spend it on the hard judgment calls in their research.
+
+In my view the fix has two parts. The first is to work much closer to the material itself, with each project's code, data and drafts in one shared place the advisor can open directly. The second is to make students' own reasoning visible alongside whatever AI helps them produce, with a few simple and explicit norms that apply to the advisor as well. Let me be clear that I think AI is extremely useful for research, and the norms here encourage students to use it heavily for code review, reproducibility checks and a first-pass referee review before a draft ever reaches the advisor. The goal of a PhD is to build your own research judgment, though, and the kit is designed to protect that.
+
+We are piloting this in my own group with one project for a term, and I will update the kit as we learn what works and what turns out to be overhead.
+
+## What is in the kit
+
+**`project-template/`** is the standard structure for every research project, meant to become a GitHub template repo. It includes a README with a map from every table and figure in the paper to the script that produces it, a running project log with a decision log (the part that pays off most when a referee asks two years later why you chose a particular specification), a `.gitignore` that keeps raw data and credentials out of the repo, a half-page "thinking memo" template, an AI referee review prompt, and a "Draft ready for review" checklist that appears under the repo's Issues tab.
+
+**`lab-handbook/`** is an internal wiki for the group, covering onboarding, the full workflow and AI norms, a one-page summary of how the group works, GitHub basics for students new to Git, data and security rules, and starter pages for methods notes, field partners and writing resources.
+
+The core norms, in brief:
+
+1. Each project has one shared home for code, de-identified data and drafts, with identifiable data kept in storage approved for it and never on GitHub or in AI tools.
+2. A short running project log replaces most email threads, updated the evening before each meeting, and meetings open with five minutes of reading it together (since most advisors, me included, rarely have time to pre-read).
+3. Students disclose in one line how AI was used on a draft, send a half-page thinking memo in their own words with any polished draft, and say where they pushed back on comments and why.
+4. Before a full draft reaches the advisor, students run an AI referee review and a reproducibility check, and are encouraged (though not required) to swap drafts with another student.
+
+## How to use it
+
+1. **Get a copy.** Click **Use this template** at the top of this page to create your own copy, or download the repo as a zip.
+2. **Choose where your group's repos will live.** If your university offers an enterprise GitHub, I would use it, since it usually comes with data approvals and keeps repos with the group after students graduate. Otherwise a free GitHub organization for the group works well.
+3. **Replace the placeholders** in both folders: `[Group name]`, `[group]` (a short lowercase prefix for repo and team names), `[advisor]`, `[ORGANIZATION]`, and the bracketed setup steps in `lab-handbook/onboarding.md`. Please also rewrite the "Why we are doing this" section of `lab-handbook/workflow-and-ai-norms.md` in your own voice, since students will read it as coming from you.
+4. **Create two private repos for your group**, one from each folder, and mark the project template as a template repo (Settings, then General, then Template repository).
+5. **Pilot with one student and one empirical project for a term** before rolling it out to everyone, and adjust what does not fit your field or your group.
+
+Everything here was written with empirical social science in mind (field experiments, surveys and administrative data), so people in other fields will probably want to adapt the project structure and the referee checklist.
+
+## Feedback and contributions
+
+I would very much like to hear how other groups adapt this. Please open an issue with suggestions, or share what you changed and why, and I will fold the most useful ideas back into the kit.
+
+## License and citation
+
+Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You are free to share and adapt the material for any purpose, including in your own group's materials, as long as you give appropriate credit. See [LICENSE.md](LICENSE.md).
+
+Suggested citation: Eesley, Chuck (2026). *Research Group Kit: Advising PhD Students When Everyone Uses AI.* GitHub repository.

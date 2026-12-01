@@ -1,0 +1,15 @@
+# Raw data (not stored in this repo)
+
+Raw data stays outside GitHub. This file records where it is and how to get access.
+
+- **Location:** [university-approved storage, path or folder name]
+- **Risk classification:** [Low / Moderate / High]
+- **Who has access:** [names; for identifiable data, only people listed on the IRB protocol]
+- **How to request access:** [steps]
+- **Files and what they contain:** [list]
+
+Rules:
+
+- Data with personal identifiers never goes into GitHub, a personal laptop folder that syncs to a consumer cloud, or an AI tool.
+- Check which data risk levels your university approves for GitHub; at many universities it is approved for low and moderate risk data only.
+- Keep the repo under 1 GB and individual files under 100 MB. Large de-identified files go in approved storage or Git LFS.

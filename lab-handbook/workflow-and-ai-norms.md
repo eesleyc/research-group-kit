@@ -1,0 +1,73 @@
+# [Group name]: Research Workflow and AI Norms
+
+## Why we are doing this
+
+[Adapt this to your own voice.] Each of our projects will have one shared home for its code, data and drafts, a running project log, and a simple weekly rhythm, and we will all follow a few common norms for how we use AI in our research. As both students and advisors use AI to help draft emails, comments and responses, it gets harder to see what each of us actually thinks, where someone is stuck, and which choices in a draft are whose. The fix is to work closer to the material itself, with code, data and drafts in a place everyone on the project can open, and to make our own reasoning visible alongside whatever AI helps us produce.
+
+AI is very useful for checking code, catching obvious weaknesses before a draft reaches the advisor, and keeping notes, and we should use it heavily for those things. The point of a PhD is to build your own research judgment, so the norms below are designed to protect that.
+
+We will pilot this with one project for a term and adjust it together.
+
+## Project setup
+
+Every project gets one private repo in the group's GitHub organization with the same folder layout (see the project-template repo), so anyone in the group, or a new RA, can find things without asking. The manuscript lives in Overleaf, synced to the repo's `paper/` folder.
+
+| File type | Location | Who has access |
+| --- | --- | --- |
+| Code, de-identified data, outputs | Private repo in the group's GitHub organization | Student, advisor, named coauthors |
+| Manuscript | Overleaf, synced to the repo | Coauthors |
+| Raw data with personal identifiers | University storage approved for high-risk data, per the IRB protocol | Only people listed on the protocol |
+| Project log, memos, comments | Shared drive folder | Project team |
+| Literature | Group reference library | Whole group |
+
+Two rules on data. Raw data with identifiers never goes into GitHub, a personal laptop folder that syncs to a consumer cloud, or an AI tool. Every number in a draft must be produced by code in the repo, with no numbers typed in by hand.
+
+## Project log
+
+One log per project replaces most email threads about it (template in the project-template repo). The student owns it and updates it before each meeting; the advisor comments directly in it. The decision log is the part that pays off most over time, since a year from now it tells us, and the referees, why we chose a given sample, specification or outcome measure.
+
+## Weekly rhythm
+
+The meeting is for judgment calls; status updates happen in writing beforehand.
+
+1. **By [6 pm] the evening before the meeting:** update the project log (status in three to five lines, your one most important open question, next steps) and push new code and outputs.
+2. **Pre-read when possible:** the advisor reads the log ahead and comments when there is time. The meeting is designed to work without it.
+3. **First five minutes of the meeting:** read the log update together.
+4. **Rest of the meeting:** work through the open questions, starting with the one you are least sure about.
+5. **Recording (optional, with everyone's consent each time):** the meeting may be transcribed so an AI summary can draft decisions and action items.
+6. **Within 24 hours after:** the student checks the AI-drafted notes, corrects them, and adds decisions to the decision log. The student, not the AI, is responsible for what goes in the log.
+
+## AI use norms
+
+Use AI as much as it helps, and be open about how you used it. These norms apply to the advisor as well.
+
+1. **Disclose.** When you send a draft or a response to comments, add one line on how AI was used.
+2. **Send a thinking memo with any polished draft.** Half a page in your own words, unedited by AI: what you believe the main finding is, what you are least sure about, and where you disagree with your advisor or a coauthor.
+3. **When responding to comments, say where you pushed back**, and why. Disagreement is welcome and useful.
+4. **Never use an AI-generated citation, number or quote you have not checked against the source.**
+5. **No sensitive data in AI tools.** Raw data with identifiers, unpublished partner data and confidential referee reports stay out of AI tools unless the tool is approved for that data and the partner agreement allows it.
+
+Where AI is very useful: reviewing and debugging analysis code, checking that the paper's numbers match the outputs, a first-pass referee review of a draft, literature search followed by reading the key papers yourself, line editing, and drafting meeting notes.
+
+Where your own judgment has to lead: the research question, the identification strategy, interpreting results, and the framing and contribution.
+
+## Before a draft reaches the advisor
+
+Open a "Draft ready for review" issue in the project repo and complete its checklist: an AI referee review using `notes/ai_referee_prompt.md`, a reproducibility check (rerun the pipeline from raw data, review code for bugs, confirm every number matches the outputs), and a thinking memo.
+
+## Feedback norms
+
+- **Line comments go in the document** (Google Docs or Overleaf), next to the text they are about.
+- **Big-picture feedback may come as a short voice memo or screen recording**, so students can hear which points matter most.
+- **Peer review (encouraged, not required).** Swap full drafts with another student and give each other written comments before a draft goes to the advisor, especially when you work on related topics or methods.
+- **Shared resources.** Add useful papers to the group library, and methods notes and reusable code to this handbook.
+
+## Pilot plan
+
+| Week | Step |
+| --- | --- |
+| 1 | Set up the repo, README, project log and shared folder; move sensitive data to approved storage |
+| 2 to 3 | Run the weekly rhythm; first thinking memo with a draft |
+| 4 to 6 | First AI referee review and reproducibility check on a full draft |
+| 7 | Short check-in: what is working, what is overhead, what to drop |
+| 8 to 10 | Adjust, then roll out to the rest of the group |
