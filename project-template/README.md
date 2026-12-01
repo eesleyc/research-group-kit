@@ -14,7 +14,7 @@ One or two sentences.
 
 - **Sources:** what, from whom, dates collected, and how access was obtained
 - **Raw data location:** where the raw data is stored (location only; see `data/raw/README.md`)
-- **Risk classification:** [Low / Moderate / High]. Only Low and Moderate Risk data may be in this repo.
+- **Risk classification:** [Low / Moderate / High]. Only data at risk levels your university approves for GitHub may be in this repo (often Low and Moderate only).
 - **IRB protocol:** [number]
 - **Pre-registration:** [link, or "not pre-registered"]
 - **Data use agreements:** [partner, and any terms that affect sharing or AI use]
