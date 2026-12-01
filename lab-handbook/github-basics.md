@@ -36,14 +36,17 @@ Overleaf can only sync with a whole GitHub repo, not a folder inside one, so eac
 
 **Set up once per project:**
 
-1. Create the project in Overleaf.
-2. In Overleaf, go to Menu > Sync > GitHub and create a new GitHub repository from the project. Set the owner to the [ORGANIZATION] organization, make it **Private**, and name it with `-paper` on the end. This needs an Overleaf plan with GitHub sync; ask your advisor if yours does not. If the organization is not offered as an owner, an organization owner may need to approve Overleaf's access to it.
-3. Add the [group] team to the paper repo, the same way as for the project repo.
-4. Put the paper repo's link in the project repo's README and `paper/README.md`.
+1. **Link your accounts.** In Overleaf, go to Account Settings and link your GitHub account. GitHub sync needs an Overleaf premium plan (individual, group or institutional); ask your advisor if yours does not have it.
+2. **Make sure the organization allows Overleaf.** Overleaf can only reach an organization's private repos after the organization approves the Overleaf app. An organization owner does this once on GitHub, under the organization's Settings > Third-party Access > OAuth app policy, by reviewing and approving Overleaf. Members can request approval when they first connect.
+3. **Create the paper repo.** Create the project in Overleaf, then go to Menu > Sync > GitHub and create a new GitHub repository from the project, in the [ORGANIZATION] organization, set to **Private**, with `-paper` on the end of the name. Overleaf cannot link an existing project to an existing repo, and the link cannot be changed later, so check the name and owner before you confirm.
+4. Add the [group] team to the paper repo, the same way as for the project repo.
+5. Put the paper repo's link in the project repo's README and `paper/README.md`.
 
 **Getting tables and figures into the paper:** after you rerun the analysis, copy the `output/tables/` and `output/figures/` folders from the project repo into the paper repo unchanged (in Finder or File Explorer, or from the project repo folder with `cp -R output/tables output/figures ../REPO-paper/`). Commit and push the paper repo, then pull the changes into Overleaf from Menu > Sync > GitHub. In the .tex, use `\input{tables/t1.tex}` and `\includegraphics{figures/fig1.pdf}`. Never edit the copied files or type numbers into the .tex by hand; if a number is wrong, fix the code, rerun it and copy again.
 
-If your Overleaf plan has no GitHub sync, upload the same folders to the Overleaf project directly (Upload) instead.
+Sync does not happen automatically: pull in Overleaf after you push, and push from Overleaf before others pull. Keep the paper repo under about 100 MB, and commits under about 100 files.
+
+**If sync is not available:** Overleaf's GitHub sync works only with github.com. If your university's enterprise GitHub is self-hosted on its own web address, or your Overleaf plan has no GitHub sync, skip the paper repo and upload the same folders to the Overleaf project directly (Upload) instead. Overleaf keeps the paper's history.
 
 ## AI coding tools
 
