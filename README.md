@@ -27,10 +27,21 @@ The core norms, in brief:
 
 ## How to use it
 
-1. **Get a copy.** Click **Use this template** at the top of this page to create your own copy, or download the repo as a zip.
+1. **Get a copy.** Download the repo as a zip (**Code**, then **Download ZIP**) and unzip it. It contains two folders, `project-template/` and `lab-handbook/`, which become two separate repos in step 4.
 2. **Choose where your group's repos will live.** If your university offers an enterprise GitHub, I would use it, since it usually comes with data approvals and keeps repos with the group after students graduate. Otherwise a free GitHub organization for the group works well.
-3. **Replace the placeholders** in both folders: `[Group name]`, `[group]` (a short lowercase prefix for repo and team names), `[advisor]`, `[ORGANIZATION]`, and the bracketed setup steps in `lab-handbook/onboarding.md`. Please also rewrite the "Why we are doing this" section of `lab-handbook/workflow-and-ai-norms.md` in your own voice, since students will read it as coming from you.
-4. **Create two private repos for your group**, one from each folder, and mark the project template as a template repo (Settings, then General, then Template repository).
+3. **Replace the placeholders** in both folders: `[Group name]`, `[group]` (a short lowercase prefix for repo and team names), `[advisor]`, `[senior student]` (who reviews the handbook each quarter), `[ORGANIZATION]`, `[6 pm]` (the log deadline before meetings), and the bracketed setup steps in `lab-handbook/onboarding.md`. Placeholders such as `[student]`, `[journal]` and `[Project title]` are filled in per project, so leave them. Please also rewrite the "Why we are doing this" section of `lab-handbook/workflow-and-ai-norms.md` in your own voice, since students will read it as coming from you.
+4. **Create two private repos for your group**, one from each folder. In the organization, create two empty private repos (for example `[group]-project-template` and `[group]-handbook`), then push each folder's contents from your computer, either with GitHub Desktop (File, then Add local repository, then Publish) or from the command line:
+
+   ```
+   cd project-template
+   git init -b main
+   git add .
+   git commit -m "Project template"
+   git remote add origin https://github.com/[ORGANIZATION]/[group]-project-template.git
+   git push -u origin main
+   ```
+
+   Repeat for `lab-handbook`. Avoid uploading through GitHub's website, which can leave out hidden files such as `.gitignore` and the `.github/` folder that holds the review checklist. Finally, mark the project template as a template repo (Settings, then General, then Template repository).
 5. **Pilot with one student and one empirical project for a term** before rolling it out to everyone, and adjust what does not fit your field or your group.
 
 Everything here was written with empirical social science in mind (field experiments, surveys and administrative data), so people in other fields will probably want to adapt the project structure and the referee checklist.
