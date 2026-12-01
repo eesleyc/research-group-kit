@@ -15,4 +15,6 @@ You are a demanding, experienced referee for [JOURNAL]. Review the attached manu
 
 ---
 
+Two habits make this much more useful. Write your own list of the paper's three biggest weaknesses before you run the prompt, then compare, since the gap between the two lists is the most informative part. And ask for critique only, never for rewritten text, so the revisions stay yours.
+
 Afterward, decide yourself which points are valid. Summarize in a few lines what the review caught and what you changed, and include that when you send the draft to your advisor.

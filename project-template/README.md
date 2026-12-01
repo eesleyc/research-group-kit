@@ -3,14 +3,25 @@
 **Team:** [student], [advisor], [coauthors]
 **Target venue:** [journal]
 **Status:** [design / data collection / analysis / drafting / under review / R&R]
-**Project log:** [link to the shared Google Doc, or see PROJECT_LOG.md]
-**Paper:** [link to the Overleaf project] · [link to the -paper repo]
+**Project log:** [link to the shared doc, or see PROJECT_LOG.md]
+
+This README is written so that it can grow into a journal replication package. Its sections follow the [template README for social science replication packages](https://social-science-data-editors.github.io/template_README/) endorsed by the AEA and other journals' data editors.
+
+## Overview
+
+Two or three sentences: what the code does, which data sources it combines, how many tables and figures it produces, and roughly how long a full run takes.
 
 ## Research question
 
 One or two sentences.
 
-## Data
+## Data availability and provenance
+
+For each data source:
+
+| Source | Provider and citation | How access was obtained | Can it be shared? | Risk level | Location |
+| --- | --- | --- | --- | --- | --- |
+| | | | | Low / Moderate / High | (location only for restricted data; see `data/raw/README.md`) |
 
 - **Sources:** what, from whom, dates collected, and how access was obtained
 - **Raw data location:** where the raw data is stored (location only; see `data/raw/README.md`)
@@ -19,14 +30,21 @@ One or two sentences.
 - **Pre-registration:** [link, or "not pre-registered"]
 - **Data use agreements:** [partner, and any terms that affect sharing or AI use]
 
+## Computational requirements
+
+- **Software and versions:** [R/Stata/Python version and every package with its version; a lock file if possible]
+- **Hardware used:** [OS, memory, anything unusual]
+- **Approximate run time:** [minutes or hours for a full run]
+
 ## How to reproduce
 
-1. **Software:** [R/Stata/Python version and key packages; lock file if any]
-2. Run `code/01_clean/` to produce `data/clean/`
-3. Run `code/02_analysis/` to produce `output/tables/`
-4. Run `code/03_figures/` to produce `output/figures/`
+Run `run_all.sh` from the repo root. It runs, in order:
 
-Every number in the paper must come from a script in this repo. No numbers typed in by hand.
+1. `code/01_clean/` to produce `data/clean/` from `data/raw/`
+2. `code/02_analysis/` to produce `output/tables/`
+3. `code/03_figures/` to produce `output/figures/`
+
+No manual steps. Every number in the paper must come from a script in this repo, with nothing typed in by hand.
 
 ## Map from paper to code
 
@@ -35,13 +53,21 @@ Every number in the paper must come from a script in this repo. No numbers typed
 | Table 1 | code/02_analysis/descriptives.R | output/tables/t1.tex |
 | Figure 1 | code/03_figures/fig1.R | output/figures/fig1.pdf |
 
+## AI use in this project
+
+Keep a running record here (it makes the paper's disclosure statement easy to write): which tools were used for what, and how outputs were verified.
+
+| Date | Tool | Used for | How it was verified |
+| --- | --- | --- | --- |
+| | | | |
+
 ## Repo settings checklist (delete once done)
 
 - [ ] Repo is **Private** and owned by the organization, not a personal account
 - [ ] [group] team added under Settings > Collaborators and teams
-- [ ] Paper repo created from Overleaf (Menu > Sync > GitHub), Private, in the organization, with the [group] team added, and linked above and in `paper/README.md`
+- [ ] Overleaf project linked to `paper/`
 - [ ] `data/raw/README.md` filled in with the raw data location and risk classification
-- [ ] Project log started (PROJECT_LOG.md or a shared Google Doc linked above)
+- [ ] Project log started (PROJECT_LOG.md or a shared doc linked above)
 
 ## Known issues
 

@@ -10,12 +10,12 @@ We will pilot this with one project for a term and adjust it together.
 
 ## Project setup
 
-Every project gets one private repo in the group's GitHub organization with the same folder layout (see the project-template repo), so anyone in the group, or a new RA, can find things without asking. The manuscript lives in Overleaf, synced to a separate private paper repo (`[group]-[short-project-name]-paper`), since Overleaf can only sync a whole repo; tables and figures are copied into it unchanged from the project repo's `output/` folder (see [github-basics.md](github-basics.md)).
+Every project gets one private repo in the group's GitHub organization with the same folder layout (see the project-template repo), so anyone in the group, or a new RA, can find things without asking. The manuscript lives in Overleaf, synced to the repo's `paper/` folder.
 
 | File type | Location | Who has access |
 | --- | --- | --- |
 | Code, de-identified data, outputs | Private repo in the group's GitHub organization | Student, advisor, named coauthors |
-| Manuscript | Overleaf, synced to the project's paper repo | Coauthors |
+| Manuscript | Overleaf, synced to the repo | Coauthors |
 | Raw data with personal identifiers | University storage approved for high-risk data, per the IRB protocol | Only people listed on the protocol |
 | Project log, memos, comments | Shared drive folder | Project team |
 | Literature | Group reference library | Whole group |
@@ -39,21 +39,24 @@ The meeting is for judgment calls; status updates happen in writing beforehand.
 
 ## AI use norms
 
-Use AI as much as it helps, and be open about how you used it. These norms apply to the advisor as well.
+Use AI as much as it helps, and be open about how you used it. These norms apply to the advisor as well, and they build on published lab AI policies and research on AI and learning (see "Further reading" at the end).
 
-1. **Disclose.** When you send a draft or a response to comments, add one line on how AI was used.
+**A rule of thumb for what to hand to AI.** Use AI for a task when you could do the task yourself and check the result; if you could not, do it yourself first, even when that feels slow, since that is where the skill gets built. This follows Krishnan's "expertise before augmentation" principle, and it means the line moves as you gain experience.
+
+1. **Disclose.** When you send a draft or a response to comments, add one line on how AI was used: the tool, what for, and how you checked it. Keep a running record in the project README so the paper's disclosure statement is easy to write.
 2. **Send a thinking memo with any polished draft.** Half a page in your own words, unedited by AI: what you believe the main finding is, what you are least sure about, and where you disagree with your advisor or a coauthor.
 3. **When responding to comments, say where you pushed back**, and why. Disagreement is welcome and useful.
-4. **Never use an AI-generated citation, number or quote you have not checked against the source.**
-5. **No sensitive data in AI tools.** Raw data with identifiers, unpublished partner data and confidential referee reports stay out of AI tools unless the tool is approved for that data and the partner agreement allows it.
+4. **You own everything you submit.** Never use an AI-generated citation, number or quote you have not checked against the source; check citations against the reference manager, since an AI tool will confidently confirm references that do not exist. AI is never listed as an author. If you find an error in AI-assisted work after it has gone out, report it right away.
+5. **Ask AI for critique and hints before answers.** When you are stuck or want feedback, ask for questions, hints or a critique, and write the fix yourself. Research on AI tutoring finds that this kind of guardrail protects learning, while asking for finished answers can leave people worse off once the tool is gone.
+6. **No sensitive data in AI tools.** Raw data with identifiers, unpublished partner data and confidential referee reports stay out of AI tools unless the tool is approved for that data and the partner agreement allows it.
 
-Where AI is very useful: reviewing and debugging analysis code, checking that the paper's numbers match the outputs, a first-pass referee review of a draft, literature search followed by reading the key papers yourself, line editing, and drafting meeting notes.
+Where AI is very useful: reviewing and debugging analysis code (with AI-written analysis code first checked on simulated data with a known answer), checking that the paper's numbers match the outputs, a first-pass referee review of a draft, literature search followed by reading the key papers yourself, line editing, and drafting meeting notes.
 
 Where your own judgment has to lead: the research question, the identification strategy, interpreting results, and the framing and contribution.
 
 ## Before a draft reaches the advisor
 
-Open a "Draft ready for review" issue in the project repo and complete its checklist: an AI referee review using `notes/ai_referee_prompt.md`, a reproducibility check (rerun the pipeline from raw data, review code for bugs, confirm every number matches the outputs), and a thinking memo.
+Open a "Draft ready for review" issue in the project repo and complete its checklist: an AI referee review using `notes/ai_referee_prompt.md` (write your own list of the paper's biggest weaknesses first, then compare), a reproducibility check (run `run_all.sh` from raw data, review code for bugs, confirm every number matches the outputs, check citations against the reference manager), and a thinking memo.
 
 ## Feedback norms
 
@@ -71,3 +74,19 @@ Open a "Draft ready for review" issue in the project repo and complete its check
 | 4 to 6 | First AI referee review and reproducibility check on a full draft |
 | 7 | Short check-in: what is working, what is overhead, what to drop |
 | 8 to 10 | Adjust, then roll out to the rest of the group |
+
+## Expectations, both ways
+
+Write down what students can expect from the advisor and what the advisor expects from students (meeting frequency, turnaround time on drafts, authorship order, how disagreements are raised), and keep to it. Lab manuals that do this tend to build trust, because students can see the advisor holding to what was written.
+
+## Further reading
+
+- Aly, M. (2018). The key to a happy lab life is in the manual. *Nature* 561: 7. Lab manual: https://github.com/alylab/labmanual
+- Bastani, H., et al. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *PNAS* 122(26). https://doi.org/10.1073/pnas.2422633122
+- Bjärkefur, K., et al. (2021). *Development Research in Practice: The DIME Analytics Data Handbook.* World Bank. https://worldbank.github.io/dime-data-handbook/
+- Gentzkow, M., and J. M. Shapiro (2014). *Code and Data for the Social Sciences: A Practitioner's Guide.* https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf
+- Gureckis, T. (2026). Lab AI Policy. https://todd.gureckislab.org/2026/03/06/genaipolicy
+- Korinek, A. (2023 and updates). Generative AI for Economic Research. *Journal of Economic Literature* 61(4). Updates at https://www.genaiforecon.org
+- Krishnan, A. (2026). Expertise before augmentation: a practical guide to using generative AI during research training. https://doi.org/10.5281/zenodo.18452319
+- Schuck Lab. AI Policy. https://schucklab.gitlab.io/ai-policy.html
+- Social Science Data Editors. Template README for social science replication packages. https://social-science-data-editors.github.io/template_README/

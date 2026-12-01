@@ -4,7 +4,7 @@ You do not need to be a Git expert. This covers what you need day to day.
 
 ## Naming
 
-Repos are named `[group]-[short-project-name]`, lowercase with hyphens, for example `smithlab-platform-entry`. The paper repo synced with Overleaf adds `-paper`, for example `smithlab-platform-entry-paper` (see Overleaf below). The prefix keeps the group's repos easy to find in a shared university organization.
+Repos are named `[group]-[short-project-name]`, lowercase with hyphens, for example `smithlab-platform-entry`. The prefix keeps the group's repos easy to find in a shared university organization.
 
 ## Two ways to work
 
@@ -26,6 +26,7 @@ Run `git pull` before you start work each day so you have your coauthors' latest
 ## Habits that help
 
 - **Commit small and often** with messages that say what changed and why ("Add district fixed effects to main spec", not "update").
+- **Run `run_all.sh` before pushing results** that will go into a draft, so the outputs in the repo always match the code.
 - **Push before each weekly meeting** so your advisor sees your current code and outputs.
 - **Use a branch for big changes** you are unsure about (`git checkout -b try-new-spec`), then open a pull request so a coauthor can look before it is merged.
 - **Never commit raw or identifiable data, passwords or API keys.** The template's `.gitignore` blocks the common cases, but check `git status` before committing. If something sensitive is committed by mistake, tell your advisor right away; deleting it in a later commit does not remove it from the history.

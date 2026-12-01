@@ -8,4 +8,4 @@ Half a page in your own words, not edited by AI. Send this with any polished dra
 
 **Where I disagree with my advisor or a coauthor, and why:**
 
-**How AI was used on the draft:** (for example, "Claude for line editing and the literature search; framing and analysis are mine")
+**How AI was used on the draft:** tool, what it was used for, and how you checked it (for example, "Claude, March 2026: line editing of sections 2 and 4 and a first-pass literature search, with every paper read and checked in Zotero; the framing and analysis are mine")
