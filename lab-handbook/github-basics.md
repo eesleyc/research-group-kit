@@ -35,6 +35,8 @@ Run `git pull` before you start work each day so you have your coauthors' latest
 
 Weekly updates and draft reviews are GitHub issues in the project repo. Open one from the repo's **Issues** tab > **New issue** and pick the template ("Weekly update" or "Draft ready for review"). Tick boxes, comment and close it on github.com or in the GitHub mobile app; GitHub Desktop does not handle issues. Mention someone with `@username` to notify them.
 
+**Milestones.** In the repo, go to **Issues** > **Milestones** > **New milestone** and give it a title, a due date and a one-line description. To attach an issue to a milestone, open the issue and pick the milestone in the right-hand sidebar.
+
 ## Overleaf
 
 Overleaf can only sync with a whole GitHub repo, not a folder inside one, so each project's paper lives in its own small repo, `[group]-[short-project-name]-paper`, next to the project repo.

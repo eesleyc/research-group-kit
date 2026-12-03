@@ -70,6 +70,7 @@ Keep a running record here (it makes the paper's disclosure statement easy to wr
 - [ ] [group] team added under Settings > Collaborators and teams
 - [ ] Paper repo created from Overleaf (Menu > Sync > GitHub), Private, in the organization, with the [group] team added, and linked above and in `paper/README.md`
 - [ ] `data/raw/README.md` filled in with the raw data location and risk classification
+- [ ] Four to six milestones set under Issues > Milestones, each with a target date
 - [ ] First "Weekly update" issue opened, and `DECISIONS.md` started with the agreed authors and author order
 
 ## Known issues

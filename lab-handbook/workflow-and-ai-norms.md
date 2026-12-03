@@ -32,6 +32,12 @@ The project log replaces most email threads about a project, and it lives in the
 
 Thinking memos go in `notes/` and are linked from the draft's review issue.
 
+## Milestones
+
+Each project has four to six milestones with target dates, set up as GitHub milestones in the project repo ([github-basics.md](github-basics.md)): for example "IRB approved", "Data collection done", "First full draft" and "Submitted to [conference], [month year]". Tasks that take more than a week get their own issue, attached to a milestone, so the milestone page shows how far along it is. There is no separate timeline to keep.
+
+Review the milestones with the advisor at the start of each quarter. When a date moves, say so rather than changing it quietly, and record the new date and the reason in `DECISIONS.md`.
+
 ## Weekly rhythm
 
 The meeting is for judgment calls; status updates happen in writing beforehand.
