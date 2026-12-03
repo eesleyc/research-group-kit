@@ -4,7 +4,7 @@
 
 - [ ] Read [workflow.md](workflow.md) and [workflow-and-ai-norms.md](workflow-and-ai-norms.md)
 - [ ] Complete human subjects training if you will touch field or survey data, and get added to the relevant IRB protocols
-- [ ] Join the group's shared reference library (for example a Zotero group)
+- [ ] Join the group's shared reference library (for example a Zotero group): install the Zotero desktop app and browser connector, sign in, accept the invitation and sync
 - [ ] Get added to the lab Shared Drive
 - [ ] Sign in to the university's approved AI tool with your university account (see [data-and-security.md](data-and-security.md))
 - [ ] Optional: find another student to swap drafts with for peer review
@@ -29,4 +29,5 @@ We use [our university's enterprise GitHub / a GitHub organization], with repos 
 - **Team settings:** make the team Secret if the organization is shared, so only its members and organization owners can see it.
 - **Repo roles:** Write for students and RAs, Admin for owners only.
 - **Coauthors at other universities:** add them as outside collaborators on the specific repos they work on. Remove access when a project ends.
+- **Zotero group library:** create it from the advisor's Zotero account (zotero.org > Groups > Create a New Group, or File > New Library > New Group in the desktop app), as a Private group, with library reading, editing and file editing limited to members. Make the co-administering student an admin. Use one collection per project, named like the repo. Every member sees the whole library, since Zotero has no per-collection permissions. Group PDFs count against the owner's file storage only, so either buy a storage plan on the owner's account or turn file storage off and keep key PDFs in the project's Shared Drive folder; check whether your university has an institutional Zotero plan first.
 - **Personal versus group repos:** research projects, the template and this handbook belong in the organization. Personal websites and anything you would take with you to another job stay in your personal account.
