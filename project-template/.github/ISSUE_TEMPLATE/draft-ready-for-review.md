@@ -21,13 +21,13 @@ labels: ["draft review"]
 - [ ] Reviewed the code for bugs (AI review is fine; I checked every change before committing), and any AI-written analysis code passed a check on simulated data
 - [ ] Every number, table and figure in the draft matches the current files in `output/`
 - [ ] Every citation checked against the reference manager
-- [ ] "Map from paper to code" and "AI use in this project" in the README are up to date
+- [ ] "Map from paper to code" and "AI use in this project" in the README, and `DECISIONS.md`, are up to date
 - [ ] Tables and figures copied unchanged from `output/` into the paper repo
 - [ ] Code and outputs pushed
 
 ## Thinking memo and disclosure
 
-- [ ] Half-page thinking memo in my own words, not edited by AI (`notes/thinking_memo_TEMPLATE.md`), linked here:
+- [ ] Half-page thinking memo in my own words, not edited by AI (from `notes/thinking_memo_TEMPLATE.md`), saved in `notes/` and linked here:
 - [ ] One line on how AI was used on the draft:
 
 ## Optional

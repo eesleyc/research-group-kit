@@ -31,6 +31,10 @@ Run `git pull` before you start work each day so you have your coauthors' latest
 - **Use a branch for big changes** you are unsure about (`git checkout -b try-new-spec`), then open a pull request so a coauthor can look before it is merged.
 - **Never commit raw or identifiable data, passwords or API keys.** The template's `.gitignore` blocks the common cases, but check `git status` before committing. If something sensitive is committed by mistake, tell your advisor right away; deleting it in a later commit does not remove it from the history.
 
+## Issues: weekly updates and draft reviews
+
+Weekly updates and draft reviews are GitHub issues in the project repo. Open one from the repo's **Issues** tab > **New issue** and pick the template ("Weekly update" or "Draft ready for review"). Tick boxes, comment and close it on github.com or in the GitHub mobile app; GitHub Desktop does not handle issues. Mention someone with `@username` to notify them.
+
 ## Overleaf
 
 Overleaf can only sync with a whole GitHub repo, not a folder inside one, so each project's paper lives in its own small repo, `[group]-[short-project-name]-paper`, next to the project repo.

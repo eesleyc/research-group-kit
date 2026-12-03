@@ -5,7 +5,8 @@
 - [ ] Read [workflow.md](workflow.md) and [workflow-and-ai-norms.md](workflow-and-ai-norms.md)
 - [ ] Complete human subjects training if you will touch field or survey data, and get added to the relevant IRB protocols
 - [ ] Join the group's shared reference library (for example a Zotero group)
-- [ ] Get added to the group's shared drive folder
+- [ ] Get added to the lab Shared Drive
+- [ ] Sign in to the university's approved AI tool with your university account (see [data-and-security.md](data-and-security.md))
 - [ ] Optional: find another student to swap drafts with for peer review
 - [ ] Set up GitHub (below), and read [github-basics.md](github-basics.md) if you are new to Git
 - [ ] Create an Overleaf account with your university email and link it to GitHub (Overleaf Account Settings); each project's paper repo is set up as described in the Overleaf section of [github-basics.md](github-basics.md#overleaf)

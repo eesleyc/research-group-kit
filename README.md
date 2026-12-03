@@ -14,14 +14,14 @@ We are piloting this in my own group with one project for a term, and I will upd
 
 ## What is in the kit
 
-**`project-template/`** is the standard structure for every research project, meant to become a GitHub template repo. It includes a README with a map from every table and figure in the paper to the script that produces it, a running project log with a decision log (the part that pays off most when a referee asks two years later why you chose a particular specification), a `.gitignore` that keeps raw data and credentials out of the repo, a half-page "thinking memo" template, an AI referee review prompt, and a "Draft ready for review" checklist that appears under the repo's Issues tab, and a short pull request template for checking code changes.
+**`project-template/`** is the standard structure for every research project, meant to become a GitHub template repo. It includes a README with a map from every table and figure in the paper to the script that produces it, a "Weekly update" issue template that serves as the project log, a `DECISIONS.md` decision log (the part that pays off most when a referee asks two years later why you chose a particular specification), a `.gitignore` that keeps raw data and credentials out of the repo, a half-page "thinking memo" template, an AI referee review prompt, and a "Draft ready for review" checklist that appears under the repo's Issues tab, and a short pull request template for checking code changes.
 
 **`lab-handbook/`** is an internal wiki for the group, covering onboarding, the full workflow and AI norms, a one-page summary of how the group works, GitHub basics for students new to Git, data and security rules, and starter pages for methods notes, field partners and writing resources.
 
 The core norms, in brief:
 
 1. Each project has one shared home for code, de-identified data and drafts, with identifiable data kept in storage approved for it and never on GitHub or in AI tools.
-2. A short running project log replaces most email threads, updated the evening before each meeting, and meetings open with five minutes of reading it together (since most advisors, me included, rarely have time to pre-read).
+2. A short weekly update, posted as an issue in the project repo the evening before each meeting, replaces most email threads, and meetings open with five minutes of reading it together (since most advisors, me included, rarely have time to pre-read).
 3. Students disclose in one line how AI was used on a draft, send a half-page thinking memo in their own words with any polished draft, and say where they pushed back on comments and why.
 4. Before a full draft reaches the advisor, students run an AI referee review and a reproducibility check, and are encouraged (though not required) to swap drafts with another student.
 

@@ -17,25 +17,31 @@ Every project gets one private repo in the group's GitHub organization with the 
 | Code, de-identified data, outputs | Private repo in the group's GitHub organization | Student, advisor, named coauthors |
 | Manuscript | Overleaf, synced to the project's paper repo | Coauthors |
 | Raw data with personal identifiers | University storage approved for high-risk data, per the IRB protocol | Only people listed on the protocol |
-| Project log, memos, comments | Shared drive folder | Project team |
+| Project log (weekly update issues, `DECISIONS.md`) and thinking memos (`notes/`) | The project repo | Student, advisor, named coauthors |
+| Drafts for comment, slides, partner files | Lab Shared Drive, one folder per project | Project team |
 | Literature | Group reference library | Whole group |
 
 Two rules on data. Raw data with identifiers never goes into GitHub or a personal laptop folder that syncs to a consumer cloud, and stays out of AI tools unless the tool is approved for that data (AI norm 6 below). Every number in a draft must be produced by code in the repo, with no numbers typed in by hand.
 
 ## Project log
 
-One log per project replaces most email threads about it (template in the project-template repo). The student owns it and updates it before each meeting; the advisor comments directly in it. The decision log is the part that pays off most over time, since a year from now it tells us, and the referees, why we chose a given sample, specification or outcome measure.
+The project log replaces most email threads about a project, and it lives in the project repo, so everything about the project is in one place and AI tools can read it alongside the code. The student owns it. It has two parts:
+
+- **Weekly update issues.** One issue per meeting, opened from the repo's "Weekly update" template: status, open questions with your best guess at each answer, and next steps. The advisor comments in the issue, the meeting notes go in as a comment, and the closed issues are the project's history.
+- **`DECISIONS.md`.** The decision log: date, decision, why, alternatives considered, who decided. It is the part that pays off most over time, since a year from now it tells us, and the referees, why we chose a given sample, specification or outcome measure.
+
+Thinking memos go in `notes/` and are linked from the draft's review issue.
 
 ## Weekly rhythm
 
 The meeting is for judgment calls; status updates happen in writing beforehand.
 
-1. **By [6 pm] the evening before the meeting:** update the project log (status in three to five lines, your one most important open question, next steps) and push new code and outputs.
-2. **Pre-read when possible:** the advisor reads the log ahead and comments when there is time. The meeting is designed to work without it.
-3. **First five minutes of the meeting:** read the log update together.
+1. **By [6 pm] the evening before the meeting:** open this week's "Weekly update" issue (status in three to five lines, your open questions with the most important first, next steps) and push new code and outputs.
+2. **Pre-read when possible:** the advisor reads the issue ahead and comments when there is time. The meeting is designed to work without it.
+3. **First five minutes of the meeting:** read the issue together, silently. The student does not narrate it; the written update is the status report.
 4. **Rest of the meeting:** work through the open questions, starting with the one you are least sure about.
 5. **Recording (optional, with everyone's consent each time):** the meeting may be transcribed so an AI summary can draft decisions and action items.
-6. **Within 24 hours after:** the student checks the AI-drafted notes, corrects them, and adds decisions to the decision log. The student, not the AI, is responsible for what goes in the log.
+6. **Within 24 hours after:** the student checks and corrects the AI-drafted notes, adds them to the issue as a comment, adds any decisions to `DECISIONS.md`, and closes the issue. The student, not the AI, is responsible for what goes in the log.
 
 ## AI use norms
 
@@ -48,7 +54,7 @@ Use AI as much as it helps, and be open about how you used it. These norms apply
 3. **When responding to comments, say where you pushed back**, and why. Disagreement is welcome and useful.
 4. **You own everything you submit.** Never use an AI-generated citation, number or quote you have not checked against the source; check citations against the reference manager, since an AI tool will confidently confirm references that do not exist. AI is never listed as an author. If you find an error in AI-assisted work after it has gone out, report it right away.
 5. **Ask AI for critique and hints before answers.** When you are stuck or want feedback, ask for questions, hints or a critique, and write the fix yourself. Research on AI tutoring finds that this kind of guardrail protects learning, while asking for finished answers can leave people worse off once the tool is gone.
-6. **No sensitive data in AI tools.** Raw data with identifiers, unpublished partner data and confidential referee reports stay out of AI tools unless the tool is approved for that data and the partner agreement allows it.
+6. **No sensitive data in AI tools.** Raw data with identifiers, unpublished partner data and confidential referee reports stay out of AI tools unless the tool is approved for that data and the partner agreement allows it. Approved tools are listed in [data-and-security.md](data-and-security.md).
 
 Where AI is very useful: reviewing and debugging analysis code (with AI-written analysis code first checked on simulated data with a known answer), checking that the paper's numbers match the outputs, a first-pass referee review of a draft, literature search followed by reading the key papers yourself, line editing, and drafting meeting notes.
 
@@ -69,7 +75,7 @@ Open a "Draft ready for review" issue in the project repo and complete its check
 
 | Week | Step |
 | --- | --- |
-| 1 | Set up the repo, README, project log and shared folder; move sensitive data to approved storage |
+| 1 | Set up the repo, README, `DECISIONS.md` and the first weekly update; move sensitive data to approved storage |
 | 2 to 3 | Run the weekly rhythm; first thinking memo with a draft |
 | 4 to 6 | First AI referee review and reproducibility check on a full draft |
 | 7 | Short check-in: what is working, what is overhead, what to drop |

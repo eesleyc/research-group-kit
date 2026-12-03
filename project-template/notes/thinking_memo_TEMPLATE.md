@@ -1,6 +1,6 @@
 # Thinking memo: [draft name], [date]
 
-Half a page in your own words, not edited by AI. Send this with any polished draft.
+Half a page in your own words, not edited by AI. Send this with any polished draft. Save it in `notes/` and link it from the draft's "Draft ready for review" issue.
 
 **What I believe the main finding is:**
 
