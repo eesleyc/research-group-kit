@@ -39,7 +39,7 @@ Weekly updates and draft reviews are GitHub issues in the project repo. Open one
 
 ## Overleaf
 
-Overleaf can only sync with a whole GitHub repo, not a folder inside one, so each project's paper lives in its own small repo, `[group]-[short-project-name]-paper`, next to the project repo.
+For papers written in LaTeX ([workflow-and-ai-norms.md](workflow-and-ai-norms.md) covers choosing between Word and LaTeX). Overleaf can only sync with a whole GitHub repo, not a folder inside one, so each project's paper lives in its own small repo, `[group]-[short-project-name]-paper`, next to the project repo.
 
 **Set up once per project:**
 

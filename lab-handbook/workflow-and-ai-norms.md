@@ -15,13 +15,25 @@ Every project gets one private repo in the group's GitHub organization with the 
 | File type | Location | Who has access |
 | --- | --- | --- |
 | Code, de-identified data, outputs | Private repo in the group's GitHub organization | Student, advisor, named coauthors |
-| Manuscript | Overleaf, synced to the project's paper repo | Coauthors |
+| Manuscript | Word in the project's Shared Drive folder, or Overleaf synced to the project's paper repo | Coauthors |
 | Raw data with personal identifiers | University storage approved for high-risk data, per the IRB protocol | Only people listed on the protocol |
 | Project log (weekly update issues, `DECISIONS.md`) and thinking memos (`notes/`) | The project repo | Student, advisor, named coauthors |
 | Drafts for comment, slides, partner files | Lab Shared Drive, one folder per project | Project team |
 | Literature | Group reference library | Whole group |
 
 Two rules on data. Raw data with identifiers never goes into GitHub or a personal laptop folder that syncs to a consumer cloud, and stays out of AI tools unless the tool is approved for that data (AI norm 6 below). Every number in a draft must be produced by code in the repo, with no numbers typed in by hand.
+
+## Writing the paper: Word or LaTeX
+
+Pick one at the start of each project and record the choice in `DECISIONS.md`. Word is the default, since most of us and most of our coauthors use it. Use LaTeX on Overleaf when the coauthors work in LaTeX or the paper is heavy on math; setup is in [github-basics.md](github-basics.md). Either way, every number in the paper comes from code in the repo.
+
+**In Word:**
+
+- **One live file** in the project's Shared Drive folder (`[project]/paper/`), not in the repo and not emailed around. Coauthors comment and track changes in it.
+- **Tables and figures come from code.** Have the scripts write tables in a form Word takes directly, such as `.docx` or `.rtf` (for example `modelsummary(..., output = "output/tables/t1.docx")` in R, `esttab using output/tables/t1.rtf` in Stata, or python-docx in Python), and figures as `.png` or `.pdf` at their final size. Insert them unchanged. After a rerun, replace them; never edit them by hand.
+- **Numbers in the text:** have the analysis code write each number you quote in the text to `output/tables/in_text_numbers.csv`, and check the draft against it before it goes out.
+- **Citations:** use the Zotero plugin for Word with the group library, so citations and the reference list come from Zotero.
+- **Versions:** at each submission, save the submitted `.docx` and its PDF in the project's folder under `paper/submitted/`, and tag the repo.
 
 ## Project log
 
@@ -72,7 +84,7 @@ Open a "Draft ready for review" issue in the project repo and complete its check
 
 ## Feedback norms
 
-- **Line comments go in the document** (Google Docs or Overleaf), next to the text they are about.
+- **Line comments go in the document** (Word, Google Docs or Overleaf), next to the text they are about.
 - **Big-picture feedback may come as a short voice memo or screen recording**, so students can hear which points matter most.
 - **Peer review (encouraged, not required).** Swap full drafts with another student and give each other written comments before a draft goes to the advisor, especially when you work on related topics or methods.
 - **Shared resources.** Add useful papers to the group library, and methods notes and reusable code to this handbook.

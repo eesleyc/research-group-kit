@@ -4,7 +4,7 @@
 **Target venue:** [journal]
 **Status:** [design / data collection / analysis / drafting / under review / R&R]
 **Project log:** weekly update issues (Issues tab, label `weekly-update`) and [DECISIONS.md](DECISIONS.md)
-**Paper:** [link to the Overleaf project] · [link to the -paper repo]
+**Paper:** [Word file in the Shared Drive, or the Overleaf project and its -paper repo]
 
 This README is written so that it can grow into a journal replication package. Its sections follow the [template README for social science replication packages](https://social-science-data-editors.github.io/template_README/) endorsed by the AEA and other journals' data editors.
 
@@ -68,7 +68,7 @@ Keep a running record here (it makes the paper's disclosure statement easy to wr
 
 - [ ] Repo is **Private** and owned by the organization, not a personal account
 - [ ] [group] team added under Settings > Collaborators and teams
-- [ ] Paper repo created from Overleaf (Menu > Sync > GitHub), Private, in the organization, with the [group] team added, and linked above and in `paper/README.md`
+- [ ] Paper set up and linked above and in `paper/README.md`: a Word file in the project's Shared Drive folder, or, for LaTeX, a paper repo created from Overleaf (Menu > Sync > GitHub), Private, in the organization, with the [group] team added
 - [ ] `data/raw/README.md` filled in with the raw data location and risk classification
 - [ ] Four to six milestones set under Issues > Milestones, each with a target date
 - [ ] First "Weekly update" issue opened, and `DECISIONS.md` started with the agreed authors and author order

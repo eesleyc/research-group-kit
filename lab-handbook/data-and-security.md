@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | Code, de-identified data, outputs | Private repos in the group's GitHub organization (on the university's enterprise GitHub if it offers one) | Only data at risk levels your university approves for that GitHub (often Low and Moderate only); keep repos under 1 GB and files under 100 MB |
 | Identifiable data (field experiments, survey PII) | University storage approved for high-risk data, per the IRB protocol | Only people listed on the protocol |
-| Manuscripts | Overleaf, synced to the project's paper repo | Paper repo is private and in the organization, like the project repo |
+| Manuscripts | Word in the project's Shared Drive folder, or Overleaf synced to the project's paper repo | A paper repo is private and in the organization, like the project repo |
 | Project log and thinking memos | The project repo: weekly update issues, `DECISIONS.md`, `notes/` | Readable by everyone with access to the repo |
 | Drafts for comment, slides, partner files | Lab Shared Drive, one folder per project | Owned by the lab, so files stay when people leave; identifiable data only if the university approves Drive for that risk level |
 

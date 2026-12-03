@@ -22,7 +22,7 @@ labels: ["draft review"]
 - [ ] Every number, table and figure in the draft matches the current files in `output/`
 - [ ] Every citation checked against the reference manager
 - [ ] "Map from paper to code" and "AI use in this project" in the README, and `DECISIONS.md`, are up to date
-- [ ] Tables and figures copied unchanged from `output/` into the paper repo
+- [ ] Tables and figures inserted (Word) or copied into the paper repo (LaTeX) unchanged from `output/`, and numbers in the text checked against `output/tables/in_text_numbers.csv`
 - [ ] Code and outputs pushed
 
 ## Thinking memo and disclosure
