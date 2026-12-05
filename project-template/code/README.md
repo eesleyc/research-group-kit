@@ -7,6 +7,7 @@
 - Use relative paths from the repo root, with no hard-coded paths to personal folders. The one exception is the raw data location, which lives outside the repo.
 - **Raw data path:** set it once per machine in a file at the repo root named `paths_local` with your language's extension, for example `paths_local.R` (`raw_dir <- "/path/to/raw"`), `paths_local.do` (`global RAW "/path/to/raw"`) or `paths_local.py` (`RAW_DIR = "/path/to/raw"`). Scripts in `01_clean/` load it first. The `.gitignore` keeps these files out of the repo, so each coauthor writes their own.
 - Write tables in the form the manuscript uses: `.tex` for LaTeX, `.docx` or `.rtf` for Word. For a Word paper, also write each number quoted in the text to `output/tables/in_text_numbers.csv`.
+- AI coding tools follow `AGENTS.md` at the repo root. Review every change before committing.
 - Set random seeds wherever randomness is involved.
 - Start each script with a short header: what it does, its inputs, and its outputs.
 - Before a full draft goes to your advisor, run `run_all.sh` from raw data on a clean setup.

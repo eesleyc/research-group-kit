@@ -10,7 +10,7 @@ We will pilot this with one project for a term and adjust it together.
 
 ## Project setup
 
-Every project gets one private repo in the group's GitHub organization with the same folder layout (see the project-template repo), so anyone in the group, or a new RA, can find things without asking. The manuscript lives in Overleaf, synced to a separate private paper repo (`[group]-[short-project-name]-paper`), since Overleaf can only sync a whole repo; tables and figures are copied into it unchanged from the project repo's `output/` folder (see [github-basics.md](github-basics.md)).
+Every project gets one private repo in the group's GitHub organization with the same folder layout (see the project-template repo), so anyone in the group, or a new RA, can find things without asking. Each repo includes an `AGENTS.md` with the rules AI coding agents follow in it. A piece of work with no code and no data, such as a literature review or an essay, can live on the shared drive alone until it gets some ([why-github-and-a-shared-drive.md](why-github-and-a-shared-drive.md)). The manuscript lives in Overleaf, synced to a separate private paper repo (`[group]-[short-project-name]-paper`), since Overleaf can only sync a whole repo; tables and figures are copied into it unchanged from the project repo's `output/` folder (see [github-basics.md](github-basics.md)).
 
 | File type | Location | Who has access |
 | --- | --- | --- |

@@ -62,6 +62,8 @@ AI tools such as Claude Code can review code, find bugs, and check that the pape
 - Make sure the repo, and anything else on your computer it can reach, contains no identifiable or partner-confidential data.
 - Review every change it proposes before committing, and say in your draft's AI disclosure how you used it.
 
+Every repo started from the template has an `AGENTS.md` file, the instructions most coding agents read when they start work in a repo, and a `CLAUDE.md` that points to it for Claude Code. It carries the group's rules for agents: never read raw or identifiable data, print aggregates only, do not commit or push unless asked, never edit outputs or raw data by hand, and say what was changed and run. Fill in its last section with your project's own rules, such as where the data lives and how the pipeline runs, and keep it current. Rules go in `AGENTS.md` only, so every tool reads the same ones. Why the file goes in the repo and not in a drive folder is in [why-github-and-a-shared-drive.md](why-github-and-a-shared-drive.md).
+
 ## Large files
 
 Keep each repo under 1 GB and each file under 100 MB. Large de-identified data goes in approved storage, with its location noted in `data/raw/README.md`, or in Git LFS if the team agrees.
