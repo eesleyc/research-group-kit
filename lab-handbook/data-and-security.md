@@ -3,6 +3,7 @@
 | Data | Where it can live | Notes |
 | --- | --- | --- |
 | Code, de-identified data, outputs | Private repos in the group's GitHub organization (on the university's enterprise GitHub if it offers one) | Only data at risk levels your university approves for that GitHub (often Low and Moderate only); keep repos under 1 GB and files under 100 MB |
+| Low- or moderate-risk data that is not public (de-identified surveys, licensed or administrative data) | Your private project folder in the group's storage on the university research cluster | Only you and [advisor]. See [where-code-runs.md](where-code-runs.md) |
 | Identifiable data (field experiments, survey PII) | University storage approved for high-risk data, per the IRB protocol | Only people listed on the protocol |
 | Manuscripts | Word in the project's Shared Drive folder, or Overleaf synced to the project's paper repo | A paper repo is private and in the organization, like the project repo |
 | Project log and thinking memos | The project repo: weekly update issues, `DECISIONS.md`, `notes/` | Readable by everyone with access to the repo |

@@ -13,6 +13,7 @@ Project-specific rules go in the last section of this file. Keep them current.
 ## Data: rules that are never relaxed
 
 - **Do not open, read, print, summarize or copy raw data.** Raw data lives outside the repo, at the path set in each person's `paths_local` file, and only scripts in `code/01_clean/` read it. Do not open those files, or any file that may hold identifiable or partner-confidential data, wherever it is. If a task seems to need it, stop and ask.
+- **Test code on `data/sample/`**, the fake data in the repo.
 - **Never add data files to git.** Do not use `git add -f`, and do not edit `.gitignore` to let data or `paths_local` files through.
 - **Print aggregates only.** Code you write or run must not print individual rows of non-public data (no `head()`, `print(df)`, `list` or `browse` on it). Report coefficients, sample sizes and tabulations without small cells.
 - **No credentials** in code, prompts, logs or commits. Keys go in a `.env` file, which is never committed.

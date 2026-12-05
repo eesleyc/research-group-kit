@@ -42,6 +42,8 @@ Only data at risk levels your university approves for GitHub may be in this repo
 
 ## How to reproduce
 
+**Where it runs:** [laptop / research cluster / secure platform]. Non-public data is processed only where it lives (see `data/raw/README.md`).
+
 Run `run_all.sh` from the repo root. It runs, in order:
 
 1. `code/01_clean/` to produce `data/clean/` from `data/raw/`
@@ -71,6 +73,7 @@ Keep a running record here (it makes the paper's disclosure statement easy to wr
 - [ ] [group] team added under Settings > Collaborators and teams
 - [ ] Paper set up and linked above and in `paper/README.md`: a Word file in the project's Shared Drive folder, or, for LaTeX, a paper repo created from Overleaf (Menu > Sync > GitHub), Private, in the organization, with the [group] team added
 - [ ] `data/raw/README.md` filled in with the raw data location and risk classification
+- [ ] For non-public data: private project folder set up on the research cluster (or secure platform) and checked, and fake sample data in `data/sample/`
 - [ ] Project folder created on the group's shared drive and linked above
 - [ ] Last section of `AGENTS.md` filled in with this project's rules for AI agents
 - [ ] Four to six milestones set under Issues > Milestones, each with a target date
