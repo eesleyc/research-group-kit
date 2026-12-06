@@ -9,7 +9,7 @@ Raw data stays outside GitHub. This file records where it is and how to get acce
 - **How to request access:** [steps]
 - **Files and what they contain:** [list]
 
-Each person sets the path to this location once per machine in a `paths_local` file at the repo root (see `code/README.md`). For laptop work, use the fake data in `data/sample/`.
+Each person sets the path to this location once per machine in a `paths_local` file at the repo root (see `code/README.md`). If you write code on a laptop for data that cannot be on one, you can test against fake data in `data/sample/` (optional).
 
 Rules:
 

@@ -11,7 +11,7 @@
 
 Why code lives in GitHub and documents on the shared drive, and not in Dropbox or in one place, is in [why-github-and-a-shared-drive.md](why-github-and-a-shared-drive.md).
 
-Before setting up storage for a new study, check your university's data risk classification guide and the IRB protocol, and note the location in the repo's `data/raw/README.md`.
+Before setting up storage for a new study, check your university's data risk classification guide, its storage recommendations and the IRB protocol, write a data management plan if the project needs one (many universities provide DMPTool templates), and note the location in the repo's `data/raw/README.md`.
 
 Never put identifiable data in GitHub or in a personal laptop folder that syncs to a consumer cloud. Keep it out of AI tools too, unless the tool is approved for that data (below).
 

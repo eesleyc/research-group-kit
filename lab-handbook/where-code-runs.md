@@ -25,10 +25,9 @@ Not sure which row your data is in? Check the IRB protocol and the data agreemen
 
 ## Day to day
 
-1. Write and test code on your laptop against the fake sample data in the repo's `data/sample/` folder.
-2. Commit and push.
-3. On the cluster, pull in your copy of the repo (keep it in your home folder) and run `run_all.sh`. Your `paths_local` file on the cluster points at your project folder (see the template's `code/README.md`).
-4. Commit the aggregate outputs from the cluster, push, and pull them on your laptop. Cleaned data made from non-public files stays on the cluster and out of git.
+1. Write your code where you are comfortable. Working directly on the cluster through its browser interface is often simplest, since you write and test against the real data in one place. If you write code on your laptop instead, use the real data when it is public or low risk; for data that cannot be on a laptop, you can test against a small fake dataset in the repo's `data/sample/` folder (optional; see its README). Commit and push.
+2. On the cluster, pull in your copy of the repo (keep it in your home folder) and run `run_all.sh`. Your `paths_local` file on the cluster points at your project folder (see the template's `code/README.md`).
+3. Commit the aggregate outputs from the cluster, push, and pull them on your laptop if you work there. Cleaned data made from non-public files stays on the cluster and out of git.
 
 [advisor] reruns a project the same way, against the same project folder. With seeds set and software versions pinned, they should get the same numbers.
 
@@ -40,7 +39,7 @@ Not sure which row your data is in? Check the IRB protocol and the data agreemen
 - **No copies of non-public data on laptops** by default.
 - **Desktop sync for a shared drive** (Google Drive for desktop, OneDrive) is fine for documents and for public or low-risk files. For moderate-risk data, use it only with [advisor]'s agreement, on a laptop that meets the university's security standards for that risk level, and only if the IRB protocol and data agreement allow it. Never for high-risk data. Even where it is allowed, every synced laptop is another copy to secure, and removing someone from the drive does not remove copies already on their machine.
 - **Never keep a Git repo inside a synced folder** (desktop sync, Dropbox, iCloud). Syncing can corrupt it.
-- **AI coding tools** run on your laptop against the sample data. On the cluster, use only university-approved AI accounts ([data-and-security.md](data-and-security.md)), and follow the repo's `AGENTS.md`, which tells agents not to open the data.
+- **AI coding tools** on the cluster run only through university-approved AI accounts ([data-and-security.md](data-and-security.md)), and follow the repo's `AGENTS.md`, which tells agents not to open the data.
 
 ## Shared teaching machines
 

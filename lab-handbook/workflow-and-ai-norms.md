@@ -82,7 +82,7 @@ Where your own judgment has to lead: the research question, the identification s
 
 ## Before a draft reaches the advisor
 
-Open a "Draft ready for review" issue in the project repo and complete its checklist: an AI referee review using `notes/ai_referee_prompt.md` (write your own list of the paper's biggest weaknesses first, then compare), a reproducibility check (run `run_all.sh` from raw data, review code for bugs, confirm every number matches the outputs, check citations against the reference manager), and a thinking memo.
+Open a "Draft ready for review" issue in the project repo and complete its checklist: an AI referee review using `notes/ai_referee_prompt.md` (write your own list of the paper's biggest weaknesses first, then compare), a reproducibility check (run `run_all.sh` from raw data, review code for bugs, confirm every number matches the outputs, check citations against the reference manager), and a thinking memo. Before a journal submission, also run the AI replication check in `notes/ai_replication_prompt.md`: reviewers and data editors increasingly use AI tools to rerun the analysis and trace every number in the paper, so it is worth finding the problems first.
 
 ## Feedback norms
 

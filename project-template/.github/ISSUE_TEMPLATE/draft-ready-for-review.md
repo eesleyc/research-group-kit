@@ -24,6 +24,7 @@ labels: ["draft review"]
 - [ ] "Map from paper to code" and "AI use in this project" in the README, and `DECISIONS.md`, are up to date
 - [ ] Tables and figures inserted (Word) or copied into the paper repo (LaTeX) unchanged from `output/`, and numbers in the text checked against `output/tables/in_text_numbers.csv`
 - [ ] Code and outputs pushed
+- [ ] If this draft is going to a journal: ran the AI replication check (`notes/ai_replication_prompt.md`), as a reviewer's AI tool would, and fixed what it found
 
 ## Thinking memo and disclosure
 
