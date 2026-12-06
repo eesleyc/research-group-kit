@@ -47,11 +47,7 @@ Many universities also run shared computers for coursework (Stanford: FarmShare)
 
 ## Research assistants
 
-- **Most RA work needs no access to the real data.** Literature work, hand-coding public sources, cleaning public data and writing code against the optional fake data all happen on a laptop and in the project repo, and the supervising student runs the code on the real data. Start new RAs this way.
-- **When an RA needs non-public data,** [advisor] approves it first, and the RA completes human subjects training and is added to the IRB protocol before any access. Then the RA is added to the group's cluster allocation.
-- **Cluster access is broad.** Group storage on most clusters is readable by every member, so an RA added to the group can read every project's folder. Before adding an RA, move any dataset whose agreement limits it to named people into a restricted folder.
-- **GitHub and the shared drive stay narrow:** invite RAs to the organization without adding them to the group's team, add them to their project's repo only, and share only their project's drive folder.
-- **When an RA leaves,** remove their cluster account along with their GitHub, drive and reference-library access.
+How RAs get access to data, the cluster, GitHub and the shared drive is in [research-assistants.md](research-assistants.md). In short: most RA work needs no access to the real data, and since cluster storage is readable by every group member, move any dataset limited to named people into a restricted folder before adding an RA.
 
 ## When you leave
 

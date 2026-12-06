@@ -8,6 +8,7 @@ Internal reference for students, RAs and coauthors. Not public. Anyone in the gr
 | --- | --- |
 | [onboarding.md](onboarding.md) | First-week checklist, including GitHub setup |
 | [github-basics.md](github-basics.md) | Repo naming, day-to-day Git, Overleaf sync, AI coding tools |
+| [research-assistants.md](research-assistants.md) | Undergraduate and masters RAs: scoping, weekly rhythm, data access, credit, leaving, and guidance for supervisors |
 | [workflow.md](workflow.md) | One-page summary of how we work |
 | [workflow-and-ai-norms.md](workflow-and-ai-norms.md) | Full workflow and AI norms |
 | [working-documents.md](working-documents.md) | How to write notes, analysis logs and decisions so they work months later; meeting transcripts; large AI tasks |

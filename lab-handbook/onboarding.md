@@ -1,5 +1,7 @@
 # Onboarding checklist
 
+Undergraduate and masters RAs: use the first-week checklist in [research-assistants.md](research-assistants.md) instead of the one below.
+
 ## Week 1
 
 - [ ] Read [workflow.md](workflow.md) and [workflow-and-ai-norms.md](workflow-and-ai-norms.md)
