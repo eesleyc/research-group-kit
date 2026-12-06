@@ -10,7 +10,7 @@ We will pilot this with one project for a term and adjust it together.
 
 ## Project setup
 
-Every project gets one private repo in the group's GitHub organization with the same folder layout (see the project-template repo), so anyone in the group, or a new RA, can find things without asking. Each repo includes an `AGENTS.md` with the rules AI coding agents follow in it. Non-public data is processed only where it lives, usually a private project folder on the university's research cluster ([where-code-runs.md](where-code-runs.md)). A piece of work with no code and no data, such as a literature review or an essay, can live on the shared drive alone until it gets some ([why-github-and-a-shared-drive.md](why-github-and-a-shared-drive.md)). The manuscript lives in Overleaf, synced to a separate private paper repo (`[group]-[short-project-name]-paper`), since Overleaf can only sync a whole repo; tables and figures are copied into it unchanged from the project repo's `output/` folder (see [github-basics.md](github-basics.md)).
+Every project gets one private repo in the group's GitHub organization with the same folder layout (see the project-template repo), so anyone in the group, or a new RA, can find things without asking. Each repo includes an `AGENTS.md` with the rules AI coding agents follow in it. Non-public data is processed only where it lives, usually a project folder on the university's research cluster ([where-code-runs.md](where-code-runs.md)). A piece of work with no code and no data, such as a literature review or an essay, can live on the shared drive alone until it gets some ([why-github-and-a-shared-drive.md](why-github-and-a-shared-drive.md)). The manuscript lives in Overleaf, synced to a separate private paper repo (`[group]-[short-project-name]-paper`), since Overleaf can only sync a whole repo; tables and figures are copied into it unchanged from the project repo's `output/` folder (see [github-basics.md](github-basics.md)).
 
 | File type | Location | Who has access |
 | --- | --- | --- |
@@ -44,6 +44,8 @@ The project log replaces most email threads about a project, and it lives in the
 
 Thinking memos go in `notes/` and are linked from the draft's review issue.
 
+Analysis rounds go in the repo's `notes/analysis_log.md`, and every working document follows the standard in [working-documents.md](working-documents.md): conclusion first, a formula for every key variable, missing kept distinct from zero, and reasons a referee would accept.
+
 ## Milestones
 
 Each project has four to six milestones with target dates, set up as GitHub milestones in the project repo ([github-basics.md](github-basics.md)): for example "IRB approved", "Data collection done", "First full draft" and "Submitted to [conference], [month year]". Tasks that take more than a week get their own issue, attached to a milestone, so the milestone page shows how far along it is. There is no separate timeline to keep.
@@ -58,7 +60,7 @@ The meeting is for judgment calls; status updates happen in writing beforehand.
 2. **Pre-read when possible:** the advisor reads the issue ahead and comments when there is time. The meeting is designed to work without it.
 3. **First five minutes of the meeting:** read the issue together, silently. The student does not narrate it; the written update is the status report.
 4. **Rest of the meeting:** work through the open questions, starting with the one you are least sure about.
-5. **Recording (optional, with everyone's consent each time):** the meeting may be transcribed so an AI summary can draft decisions and action items.
+5. **Recording (optional, with everyone's consent each time):** the meeting may be transcribed so an AI summary can draft decisions and action items. Keep the transcript unedited in the project's shared drive folder ([working-documents.md](working-documents.md)).
 6. **Within 24 hours after:** the student checks and corrects the AI-drafted notes, adds them to the issue as a comment, adds any decisions to `DECISIONS.md`, and closes the issue. The student, not the AI, is responsible for what goes in the log.
 
 ## AI use norms
@@ -74,7 +76,7 @@ Use AI as much as it helps, and be open about how you used it. These norms apply
 5. **Ask AI for critique and hints before answers.** When you are stuck or want feedback, ask for questions, hints or a critique, and write the fix yourself. Research on AI tutoring finds that this kind of guardrail protects learning, while asking for finished answers can leave people worse off once the tool is gone.
 6. **No sensitive data in AI tools.** Raw data with identifiers, unpublished partner data and confidential referee reports stay out of AI tools unless the tool is approved for that data and the partner agreement allows it. Approved tools are listed in [data-and-security.md](data-and-security.md).
 
-Where AI is very useful: reviewing and debugging analysis code (with AI-written analysis code first checked on simulated data with a known answer), checking that the paper's numbers match the outputs, a first-pass referee review of a draft, literature search followed by reading the key papers yourself, line editing, and drafting meeting notes.
+Where AI is very useful: reviewing and debugging analysis code (with AI-written analysis code first checked on simulated data with a known answer), checking that the paper's numbers match the outputs, a first-pass referee review of a draft, literature search followed by reading the key papers yourself (to pull details from papers, ask five to ten specific questions of the full text, since summaries of abstracts drop details that matter), line editing, and drafting meeting notes.
 
 Where your own judgment has to lead: the research question, the identification strategy, interpreting results, and the framing and contribution.
 

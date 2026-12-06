@@ -9,7 +9,7 @@ The rule: data stays in one place that is approved for it, code moves to the dat
 | Data | Where it lives | Where the code runs |
 | --- | --- | --- |
 | Public data, or small low-risk files | A laptop, the repo (if small and the license allows), or the project's shared drive folder | A laptop |
-| Low- or moderate-risk data that is not public (de-identified surveys, licensed or administrative data) | Your private project folder in the group's storage on [the university research cluster] (Stanford: Sherlock) | [the university research cluster] |
+| Low- or moderate-risk data that is not public (de-identified surveys, licensed or administrative data) | Your project folder in the group's storage on [the university research cluster] (Stanford: Sherlock) | [the university research cluster] |
 | High-risk data (identifiable data, PII) | [the university's secure platform for high-risk data] (Stanford: Carina), as named in the IRB protocol | That platform |
 
 Not sure which row your data is in? Check the IRB protocol and the data agreement, and ask [advisor] before you download anything. Datasets too large for the group's allocation go on [larger long-term storage] (Stanford: Oak).
@@ -17,8 +17,9 @@ Not sure which row your data is in? Check the IRB protocol and the data agreemen
 ## The group's cluster space
 
 - **Getting an account.** [advisor] sponsors accounts in the group's allocation on [the university research cluster]; send them your university ID. Many clusters offer a browser interface with RStudio, Jupyter and VS Code (Stanford: Sherlock OnDemand), which spares you the command line.
-- **Your private project folder.** Each student project has its own folder in the group's storage that only that student and [advisor] can open; other members of the group cannot. Group storage on most clusters is readable by every member by default, so ask the cluster's support team to set up these folders, with new files inheriting the same restriction. Record the path in the project repo's `data/raw/README.md`. Check it works: try to list another student's folder. That should fail.
-- **Keep project data in the project folder.** Not in shared group locations outside it, which every member can read; not only in your personal home folder, which [advisor] cannot open and which may be archived or deleted when your account closes; and not in scratch space, which is usually purged after a set time.
+- **Your project folder.** Each project has its own folder in the group's shared storage, named like the repo. Record the path in the project repo's `data/raw/README.md`.
+- **Who can see it.** Group storage on most clusters is readable by every member of the group. If a data agreement limits who may see a dataset, ask the cluster's support team for a folder restricted to the people it names, or, if your group prefers, set up a restricted folder for every project.
+- **Keep project data in the project folder.** Not only in your personal home folder, which [advisor] cannot open and which may be archived or deleted when your account closes; and not in scratch space, which is usually purged after a set time.
 - **Make raw files read-only** once they are in place, so nobody overwrites them by accident.
 - **Backups.** Check whether each storage tier is backed up. Large, cheap storage often is not, so keep a second copy of the raw data in approved storage.
 
@@ -54,4 +55,4 @@ Many universities also run shared computers for coursework (Stanford: FarmShare)
 ## For owners
 
 - **Membership.** Add and remove people through the cluster's support team, and review the member list when they send it.
-- **New student project.** Ask for a private project folder for that student and [advisor], then have the student check that others cannot open it.
+- **New project.** The student creates the project folder and records its path. When a data agreement limits who may see a dataset, ask for a restricted folder and have someone outside the project check that they cannot open it.

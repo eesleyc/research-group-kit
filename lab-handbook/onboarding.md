@@ -9,7 +9,7 @@
 - [ ] Sign in to the university's approved AI tool with your university account (see [data-and-security.md](data-and-security.md))
 - [ ] Optional: find another student to swap drafts with for peer review
 - [ ] Set up GitHub (below), and read [github-basics.md](github-basics.md) if you are new to Git
-- [ ] If your project uses data that is not public, get an account on [the university research cluster] and your private project folder, and read [where-code-runs.md](where-code-runs.md)
+- [ ] If your project uses data that is not public, get an account on [the university research cluster] and set up your project folder, and read [where-code-runs.md](where-code-runs.md)
 - [ ] Create an Overleaf account with your university email and link it to GitHub (Overleaf Account Settings); each project's paper repo is set up as described in the Overleaf section of [github-basics.md](github-basics.md#overleaf)
 
 ## GitHub setup

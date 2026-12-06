@@ -2,7 +2,7 @@
 
 This is a research project repo in [Group name]. These instructions apply to any AI agent working here: Claude Code, Codex, Copilot, Cursor or another tool. `CLAUDE.md` points here. The person running the agent is responsible for everything it does, and the group's rules are in the lab handbook ([link to the group handbook]).
 
-Project-specific rules go in the last section of this file. Keep them current.
+Project-specific rules go in the last section of this file. The project lead owns this file: keep it current, and prune it each quarter so it does not fill up with rules nobody remembers the reason for.
 
 ## Read first
 
@@ -26,7 +26,9 @@ Project-specific rules go in the last section of this file. Keep them current.
 - **Never edit raw data.** Scripts write only to `data/clean/` or `output/`.
 - **Follow `code/README.md`:** relative paths from the repo root, random seeds set, and a header in each script giving what it does, its inputs and its outputs.
 - **Keep the README's paper-to-code map current** when you add or rename a script that produces a table or figure.
-- **`DECISIONS.md` is append-only.** Add entries only when asked, newest first, and never edit or delete old ones.
+- **Only confirmed entries in `DECISIONS.md` are decisions.** Proposals in issues, notes or transcripts are not. Add entries only when asked, newest first; never edit or delete old ones except to mark them superseded, and never invent a reason that was not recorded.
+- **For a large or unclear task, ask and plan first.** Ask the questions you need answered, propose a plan, do one sample section for the person to check, and only then do the rest.
+- **Results:** follow `notes/analysis_log.md`. State the question before running anything, record every specification you run, and never present a result as current unless it came from the current code and data.
 - **Do not write or edit thinking memos** (`notes/thinking_memo_*`). They are the author's own words, unedited by AI.
 - **Never invent a citation, number or quote.** Flag anything you could not check against its source.
 

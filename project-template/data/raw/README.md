@@ -2,7 +2,7 @@
 
 Raw data stays outside GitHub. This file records where it is and how to get access.
 
-- **Location:** [for non-public low- or moderate-risk data, the project's private folder on the university research cluster, giving the full path; for high-risk data, the secure platform's project; for public data, the source]
+- **Location:** [for non-public low- or moderate-risk data, the project's folder on the university research cluster, giving the full path; for high-risk data, the secure platform's project; for public data, the source]
 - **Where the code runs:** [laptop / research cluster / secure platform]
 - **Risk classification:** [Low / Moderate / High]
 - **Who has access:** [names; for identifiable data, only people listed on the IRB protocol]

@@ -3,7 +3,7 @@
 **Team:** [student], [advisor], [coauthors]
 **Target venue:** [journal]
 **Status:** [design / data collection / analysis / drafting / under review / R&R]
-**Project log:** weekly update issues (Issues tab, label `weekly-update`) and [DECISIONS.md](DECISIONS.md)
+**Project log:** weekly update issues (Issues tab, label `weekly-update`), [DECISIONS.md](DECISIONS.md) and the [analysis log](notes/analysis_log.md)
 **Paper:** [Word file in the Shared Drive, or the Overleaf project and its -paper repo]
 **Drive folder:** [link to the project's folder on the group's shared drive]
 
@@ -73,7 +73,7 @@ Keep a running record here (it makes the paper's disclosure statement easy to wr
 - [ ] [group] team added under Settings > Collaborators and teams
 - [ ] Paper set up and linked above and in `paper/README.md`: a Word file in the project's Shared Drive folder, or, for LaTeX, a paper repo created from Overleaf (Menu > Sync > GitHub), Private, in the organization, with the [group] team added
 - [ ] `data/raw/README.md` filled in with the raw data location and risk classification
-- [ ] For non-public data: private project folder set up on the research cluster (or secure platform) and checked, and fake sample data in `data/sample/`
+- [ ] For non-public data: project folder set up on the research cluster (or secure platform), and fake sample data in `data/sample/`
 - [ ] Project folder created on the group's shared drive and linked above
 - [ ] Last section of `AGENTS.md` filled in with this project's rules for AI agents
 - [ ] Four to six milestones set under Issues > Milestones, each with a target date

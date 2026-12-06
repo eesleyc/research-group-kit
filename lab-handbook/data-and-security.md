@@ -3,7 +3,7 @@
 | Data | Where it can live | Notes |
 | --- | --- | --- |
 | Code, de-identified data, outputs | Private repos in the group's GitHub organization (on the university's enterprise GitHub if it offers one) | Only data at risk levels your university approves for that GitHub (often Low and Moderate only); keep repos under 1 GB and files under 100 MB |
-| Low- or moderate-risk data that is not public (de-identified surveys, licensed or administrative data) | Your private project folder in the group's storage on the university research cluster | Only you and [advisor]. See [where-code-runs.md](where-code-runs.md) |
+| Low- or moderate-risk data that is not public (de-identified surveys, licensed or administrative data) | Your project folder in the group's storage on the university research cluster | Members of the group's cluster allocation; a restricted folder when the data agreement requires one. See [where-code-runs.md](where-code-runs.md) |
 | Identifiable data (field experiments, survey PII) | University storage approved for high-risk data, per the IRB protocol | Only people listed on the protocol |
 | Manuscripts | Word in the project's Shared Drive folder, or Overleaf synced to the project's paper repo | A paper repo is private and in the organization, like the project repo |
 | Project log and thinking memos | The project repo: weekly update issues, `DECISIONS.md`, `notes/` | Readable by everyone with access to the repo |
@@ -14,6 +14,15 @@ Why code lives in GitHub and documents on the shared drive, and not in Dropbox o
 Before setting up storage for a new study, check your university's data risk classification guide and the IRB protocol, and note the location in the repo's `data/raw/README.md`.
 
 Never put identifiable data in GitHub or in a personal laptop folder that syncs to a consumer cloud. Keep it out of AI tools too, unless the tool is approved for that data (below).
+
+## Projects led outside the group
+
+Projects from before your PhD or postdoc, or led by faculty at other universities, follow the lead institution's rules.
+
+- **Their data stays where that project's IRB protocol and data agreements say**, which is often the other university's systems. Do not copy it into the group's cluster storage or onto your laptop unless the agreement allows it.
+- **The lead faculty member decides** where the code lives and who can see it. These repos do not have to be in our organization.
+- **Your university's IRB** may need to be involved when you work on another institution's human-subjects project, so check with them.
+- **Tell [advisor] the project exists**, so that you can plan your time together and no data ends up somewhere it should not be. [advisor] does not need access.
 
 ## AI tools and data
 
