@@ -45,6 +45,14 @@ Not sure which row your data is in? Check the IRB protocol and the data agreemen
 
 Many universities also run shared computers for coursework (Stanford: FarmShare). They are easy to get onto, but storage is usually personal and tied to the student's account, with no group space, so data there leaves with the student and the advisor cannot open it. They may also be restricted to certain kinds of research. Use them for coursework and for trying things out with public data, not as the home of a project's data.
 
+## Research assistants
+
+- **Most RA work needs no access to the real data.** Literature work, hand-coding public sources, cleaning public data and writing code against the optional fake data all happen on a laptop and in the project repo, and the supervising student runs the code on the real data. Start new RAs this way.
+- **When an RA needs non-public data,** [advisor] approves it first, and the RA completes human subjects training and is added to the IRB protocol before any access. Then the RA is added to the group's cluster allocation.
+- **Cluster access is broad.** Group storage on most clusters is readable by every member, so an RA added to the group can read every project's folder. Before adding an RA, move any dataset whose agreement limits it to named people into a restricted folder.
+- **GitHub and the shared drive stay narrow:** invite RAs to the organization without adding them to the group's team, add them to their project's repo only, and share only their project's drive folder.
+- **When an RA leaves,** remove their cluster account along with their GitHub, drive and reference-library access.
+
 ## When you leave
 
 - All project data is in the project folder, nothing only in your home folder.
