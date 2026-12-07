@@ -52,12 +52,14 @@ Run `run_all.sh` from the repo root. It runs, in order:
 
 No manual steps. Every number in the paper must come from a script in this repo, with nothing typed in by hand.
 
+**Worked example.** The template ships with a small example in base R (no packages needed): fake data in `data/sample/sample.csv`, a cleaning script, a regression that writes Table 1 and `in_text_numbers.csv`, and a figure. Run `bash run_all.sh` to see the whole pipeline work, then replace the example scripts with your own.
+
 ## Map from paper to code
 
 | Table/Figure | Script | Output file |
 | --- | --- | --- |
-| Table 1 | code/02_analysis/descriptives.R | output/tables/t1.tex |
-| Figure 1 | code/03_figures/fig1.R | output/figures/fig1.pdf |
+| Table 1 | code/02_analysis/01_main_model.R | output/tables/t1_main_model.csv |
+| Figure 1 | code/03_figures/01_fig_outcome.R | output/figures/fig1_outcome_by_group.png |
 
 ## AI use in this project
 
