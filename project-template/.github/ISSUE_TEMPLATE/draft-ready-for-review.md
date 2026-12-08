@@ -28,7 +28,8 @@ labels: ["draft review"]
 
 ## Thinking memo and disclosure
 
-- [ ] Half-page thinking memo in my own words, not edited by AI (from `notes/thinking_memo_TEMPLATE.md`), saved in `notes/` and linked here:
+- [ ] My latest weekly update covers this draft, and its three questions are linked here:
+- [ ] Or, if no update covers it: half-page thinking memo in my own words, not edited by AI (from `notes/thinking_memo_TEMPLATE.md`), saved in `notes/` and linked here:
 - [ ] One line on how AI was used on the draft:
 
 ## Optional

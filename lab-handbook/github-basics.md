@@ -28,12 +28,12 @@ Run `git pull` before you start work each day so you have your coauthors' latest
 - **Commit small and often** with messages that say what changed and why ("Add district fixed effects to main spec", not "update").
 - **Run `run_all.sh` before pushing results** that will go into a draft, so the outputs in the repo always match the code.
 - **Push before each weekly meeting** so your advisor sees your current code and outputs.
-- **Use a branch for big changes** you are unsure about (`git checkout -b try-new-spec`), then open a pull request so a coauthor can look before it is merged.
+- **`main` is for work ready to discuss; branches are for messy experiments.** Start one with `git checkout -b try-new-spec` (or Branch > New branch in GitHub Desktop) and push it as often as you like without tidying it. Nobody comments on a branch unless you ask. When the work is ready to discuss, open a pull request to merge it into `main`. The reasons are in [workflow-and-ai-norms.md](workflow-and-ai-norms.md#main-and-branches).
 - **Never commit raw or identifiable data, passwords or API keys.** The template's `.gitignore` blocks the common cases, but check `git status` before committing. If something sensitive is committed by mistake, tell your advisor right away; deleting it in a later commit does not remove it from the history.
 
-## Issues: weekly updates and draft reviews
+## Issues: weekly updates, draft reviews and advisor comments
 
-Weekly updates and draft reviews are GitHub issues in the project repo. Open one from the repo's **Issues** tab > **New issue** and pick the template ("Weekly update" or "Draft ready for review"). Tick boxes, comment and close it on github.com or in the GitHub mobile app; GitHub Desktop does not handle issues. Mention someone with `@username` to notify them.
+Weekly updates, draft reviews and big-picture advisor comments are GitHub issues in the project repo. Open one from the repo's **Issues** tab > **New issue** and pick the template ("Weekly update", "Draft ready for review" or "Advisor comment"). Tick boxes, comment and close it on github.com or in the GitHub mobile app; GitHub Desktop does not handle issues. Mention someone with `@username` to notify them.
 
 **Milestones.** In the repo, go to **Issues** > **Milestones** > **New milestone** and give it a title, a due date and a one-line description. To attach an issue to a milestone, open the issue and pick the milestone in the right-hand sidebar.
 

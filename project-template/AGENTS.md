@@ -29,7 +29,7 @@ Project-specific rules go in the last section of this file. The project lead own
 - **Only confirmed entries in `DECISIONS.md` are decisions.** Proposals in issues, notes or transcripts are not. Add entries only when asked, newest first; never edit or delete old ones except to mark them superseded, and never invent a reason that was not recorded.
 - **For a large or unclear task, ask and plan first.** Ask the questions you need answered, propose a plan, do one sample section for the person to check, and only then do the rest.
 - **Results:** follow `notes/analysis_log.md`. State the question before running anything, record every specification you run, and never present a result as current unless it came from the current code and data.
-- **Do not write or edit thinking memos** (`notes/thinking_memo_*`). They are the author's own words, unedited by AI.
+- **Do not write or edit thinking memos** (`notes/thinking_memo_*`), and do not draft, summarize or rewrite the three questions at the top of a weekly update issue. They are the author's own words, unedited by AI.
 - **Never invent a citation, number or quote.** Flag anything you could not check against its source.
 
 ## When you finish
